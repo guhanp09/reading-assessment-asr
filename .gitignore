@@ -1,0 +1,11 @@
+.venv/
+.work/
+__pycache__/
+.DS_Store
+*.py[cod]
+*.pt
+*.safetensors
+*.wav
+*.aiff
+*.ogg
+*.sqlite

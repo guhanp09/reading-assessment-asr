@@ -1,0 +1,14 @@
+{
+  "scope": "offline English documentary transcription and caption rendering",
+  "source_takes": 5,
+  "source_minutes_rounded": 22.6,
+  "delivered_seconds": 1363.0,
+  "display_words": 2794,
+  "caption_pages": 396,
+  "render_fps": 30,
+  "maximum_render_word_onset_error_ms": 15.333,
+  "missed_highlights": 0,
+  "overlapping_highlights": 0,
+  "sentence_boundary_crossings": 0,
+  "audio_packet_hash_unchanged_across_caption_revision": true
+}

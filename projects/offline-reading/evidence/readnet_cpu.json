@@ -1,0 +1,99 @@
+{
+  "dataset": "PrathamOrgAI/ReadNet",
+  "revision": "9d0a3693dd3f3b5f4fa0ea353f43f1c3d603194f",
+  "license": "CC BY-NC 4.0",
+  "model": "Systran/faster-whisper-tiny",
+  "model_revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+  "architecture": "arm64",
+  "threads": 5,
+  "beam_size": 5,
+  "token_budget": 160,
+  "runs": {
+    "float32": {
+      "overall": {
+        "clips": 48,
+        "audio_seconds": 691.8,
+        "words": 1184,
+        "word_edits": 1558,
+        "characters": 4448,
+        "character_edits": 5966,
+        "wer": 1.3158783783783783,
+        "cer": 1.3412769784172662,
+        "empty_outputs": 0,
+        "median_decode_seconds": 1.3323571670043748,
+        "realtime_factor": 0.09382273669852016
+      },
+      "languages": {
+        "hi": {
+          "clips": 24,
+          "audio_seconds": 358.96,
+          "words": 704,
+          "word_edits": 857,
+          "characters": 2366,
+          "character_edits": 3012,
+          "wer": 1.2173295454545454,
+          "cer": 1.2730346576500422,
+          "empty_outputs": 0,
+          "median_decode_seconds": 1.4567820625088643,
+          "realtime_factor": 0.09709531783501181
+        },
+        "mr": {
+          "clips": 24,
+          "audio_seconds": 332.84,
+          "words": 480,
+          "word_edits": 701,
+          "characters": 2082,
+          "character_edits": 2954,
+          "wer": 1.4604166666666667,
+          "cer": 1.4188280499519692,
+          "empty_outputs": 0,
+          "median_decode_seconds": 1.1982909379948978,
+          "realtime_factor": 0.09029333601123787
+        }
+      }
+    },
+    "int8": {
+      "overall": {
+        "clips": 48,
+        "audio_seconds": 691.8,
+        "words": 1184,
+        "word_edits": 1620,
+        "characters": 4448,
+        "character_edits": 5993,
+        "wer": 1.3682432432432432,
+        "cer": 1.3473471223021583,
+        "empty_outputs": 0,
+        "median_decode_seconds": 0.784832124998502,
+        "realtime_factor": 0.05792539552767114
+      },
+      "languages": {
+        "hi": {
+          "clips": 24,
+          "audio_seconds": 358.96,
+          "words": 704,
+          "word_edits": 891,
+          "characters": 2366,
+          "character_edits": 2993,
+          "wer": 1.265625,
+          "cer": 1.2650042265426882,
+          "empty_outputs": 0,
+          "median_decode_seconds": 0.7849517290014774,
+          "realtime_factor": 0.05467803156063639
+        },
+        "mr": {
+          "clips": 24,
+          "audio_seconds": 332.84,
+          "words": 480,
+          "word_edits": 729,
+          "characters": 2082,
+          "character_edits": 3000,
+          "wer": 1.51875,
+          "cer": 1.440922190201729,
+          "empty_outputs": 0,
+          "median_decode_seconds": 0.7815738749995944,
+          "realtime_factor": 0.06142760009925747
+        }
+      }
+    }
+  }
+}

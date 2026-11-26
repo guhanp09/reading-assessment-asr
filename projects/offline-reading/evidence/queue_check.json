@@ -1,0 +1,28 @@
+{
+  "job_id": "c756d8560321ea55f882e8d6dd7a6055c861edfd613218e46c646ae78de6b879",
+  "seconds": 2.410625,
+  "pcm_bytes": 77184,
+  "opus_bytes": 5796,
+  "upload_bytes": 7823,
+  "offline_flush": {
+    "sent": 0,
+    "pending": 1
+  },
+  "reconnected_flush": {
+    "sent": 1,
+    "pending": 0
+  },
+  "replay_after_server_restart_cached": true,
+  "result_rows": 1,
+  "upload_saving_fraction": 0.8986447968490879,
+  "transcript": "Nila left the scarf beside the door.",
+  "miscues": [
+    [
+      "omission",
+      3,
+      "bright",
+      ""
+    ]
+  ],
+  "estimated_wcpm": 174.22867513611615
+}

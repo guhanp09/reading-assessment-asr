@@ -1,0 +1,2490 @@
+{
+  "model": "Systran/faster-whisper-tiny",
+  "input": "scripted macOS synthetic voices",
+  "arms": {
+    "unprompted": {
+      "cases": [
+        {
+          "id": "en-clean",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright scarf beside the door.",
+          "seconds": 2.8633125,
+          "hypothesis": "Nila left the bright scarf beside the door.",
+          "reference_events": [],
+          "asr_events": [],
+          "reference_wcpm": 167.63800667932682,
+          "estimated_wcpm": 167.63800667932682
+        },
+        {
+          "id": "en-omission",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the scarf beside the door.",
+          "seconds": 2.410625,
+          "hypothesis": "Nila left the scarf beside the door.",
+          "reference_events": [
+            [
+              "omission",
+              3,
+              "bright",
+              ""
+            ]
+          ],
+          "asr_events": [
+            [
+              "omission",
+              3,
+              "bright",
+              ""
+            ]
+          ],
+          "reference_wcpm": 174.22867513611615,
+          "estimated_wcpm": 174.22867513611615
+        },
+        {
+          "id": "en-substitution",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright star beside the door.",
+          "seconds": 2.782125,
+          "hypothesis": "Nila left the bright star beside the door.",
+          "reference_events": [
+            [
+              "substitution",
+              4,
+              "scarf",
+              "star"
+            ]
+          ],
+          "asr_events": [
+            [
+              "substitution",
+              4,
+              "scarf",
+              "star"
+            ]
+          ],
+          "reference_wcpm": 150.96374174417036,
+          "estimated_wcpm": 150.96374174417036
+        },
+        {
+          "id": "en-repetition",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright scarf scarf beside the door.",
+          "seconds": 3.6670625,
+          "hypothesis": "Nila left the bright scarf, scarf beside the door.",
+          "reference_events": [
+            [
+              "repetition",
+              4,
+              "",
+              "scarf"
+            ]
+          ],
+          "asr_events": [
+            [
+              "repetition",
+              4,
+              "",
+              "scarf"
+            ]
+          ],
+          "reference_wcpm": 130.89496020315988,
+          "estimated_wcpm": 130.89496020315988
+        },
+        {
+          "id": "en-insertion",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the very bright scarf beside the door.",
+          "seconds": 3.2,
+          "hypothesis": "Nila left the very bright scarf beside the door.",
+          "reference_events": [
+            [
+              "insertion",
+              3,
+              "",
+              "very"
+            ]
+          ],
+          "asr_events": [
+            [
+              "insertion",
+              3,
+              "",
+              "very"
+            ]
+          ],
+          "reference_wcpm": 150.0,
+          "estimated_wcpm": 150.0
+        },
+        {
+          "id": "hi-clean",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 2.6276875,
+          "hypothesis": "Nilan ilal back darwazi's past raka",
+          "reference_events": [],
+          "asr_events": [
+            [
+              "omission",
+              0,
+              "नीला",
+              ""
+            ],
+            [
+              "omission",
+              1,
+              "ने",
+              ""
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "nilan"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "ilal"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "back"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "darwazi's"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "past"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "raka"
+            ]
+          ],
+          "reference_wcpm": 182.67012344504437,
+          "estimated_wcpm": 0.0
+        },
+        {
+          "id": "hi-omission",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने बैग दरवाज़े के पास रखा।",
+          "seconds": 2.3258125,
+          "hypothesis": "Neelani back darwazi's past raka",
+          "reference_events": [
+            [
+              "omission",
+              2,
+              "लाल",
+              ""
+            ]
+          ],
+          "asr_events": [
+            [
+              "omission",
+              0,
+              "नीला",
+              ""
+            ],
+            [
+              "omission",
+              1,
+              "ने",
+              ""
+            ],
+            [
+              "omission",
+              2,
+              "लाल",
+              ""
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "neelani"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "back"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "darwazi's"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "past"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "raka"
+            ]
+          ],
+          "reference_wcpm": 180.58205465831833,
+          "estimated_wcpm": 0.0
+        },
+        {
+          "id": "hi-substitution",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने नीला बैग दरवाज़े के पास रखा।",
+          "seconds": 2.6393125,
+          "hypothesis": "Neelani Neelab Bhaktar Vazi's Pass Raka",
+          "reference_events": [
+            [
+              "substitution",
+              2,
+              "लाल",
+              "नीला"
+            ]
+          ],
+          "asr_events": [
+            [
+              "omission",
+              0,
+              "नीला",
+              ""
+            ],
+            [
+              "omission",
+              1,
+              "ने",
+              ""
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "neelani"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "neelab"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "bhaktar"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "vazi's"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "pass"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "raka"
+            ]
+          ],
+          "reference_wcpm": 159.13234980700466,
+          "estimated_wcpm": 0.0
+        },
+        {
+          "id": "hi-repetition",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने लाल लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 3.255125,
+          "hypothesis": "Nila Nilaal Laugag Dervasi's past raka",
+          "reference_events": [
+            [
+              "repetition",
+              2,
+              "",
+              "लाल"
+            ]
+          ],
+          "asr_events": [
+            [
+              "omission",
+              0,
+              "नीला",
+              ""
+            ],
+            [
+              "omission",
+              1,
+              "ने",
+              ""
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "nila"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "nilaal"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "laugag"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "dervasi's"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "past"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "raka"
+            ]
+          ],
+          "reference_wcpm": 147.45977497023924,
+          "estimated_wcpm": 0.0
+        },
+        {
+          "id": "hi-insertion",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने बड़ा लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 2.9413125,
+          "hypothesis": "Nila ni bara lal back darwazi kipas raka",
+          "reference_events": [
+            [
+              "insertion",
+              2,
+              "",
+              "बड़ा"
+            ]
+          ],
+          "asr_events": [
+            [
+              "substitution",
+              0,
+              "नीला",
+              "nila"
+            ],
+            [
+              "substitution",
+              1,
+              "ने",
+              "ni"
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "bara"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "lal"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "back"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "darwazi"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "kipas"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "raka"
+            ]
+          ],
+          "reference_wcpm": 163.19245234907885,
+          "estimated_wcpm": 0.0
+        }
+      ],
+      "event_scores": {
+        "insertion": {
+          "reference": 2,
+          "predicted": 1,
+          "matched": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "omission": {
+          "reference": 2,
+          "predicted": 10,
+          "matched": 2,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333333333333333
+        },
+        "repetition": {
+          "reference": 2,
+          "predicted": 1,
+          "matched": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "substitution": {
+          "reference": 2,
+          "predicted": 32,
+          "matched": 1,
+          "precision": 0.03125,
+          "recall": 0.5,
+          "f1": 0.058823529411764705
+        }
+      },
+      "wcpm_agreement": {
+        "clips": 10,
+        "mean_absolute_error": 83.30367552296855,
+        "mean_signed_error": -83.30367552296855
+      }
+    },
+    "passage_prompt": {
+      "cases": [
+        {
+          "id": "en-clean",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright scarf beside the door.",
+          "seconds": 2.8633125,
+          "hypothesis": "Nila left the bright scarf beside the door.",
+          "reference_events": [],
+          "asr_events": [],
+          "reference_wcpm": 167.63800667932682,
+          "estimated_wcpm": 167.63800667932682
+        },
+        {
+          "id": "en-omission",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the scarf beside the door.",
+          "seconds": 2.410625,
+          "hypothesis": "Nila left the scarf beside the door.",
+          "reference_events": [
+            [
+              "omission",
+              3,
+              "bright",
+              ""
+            ]
+          ],
+          "asr_events": [
+            [
+              "omission",
+              3,
+              "bright",
+              ""
+            ]
+          ],
+          "reference_wcpm": 174.22867513611615,
+          "estimated_wcpm": 174.22867513611615
+        },
+        {
+          "id": "en-substitution",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright star beside the door.",
+          "seconds": 2.782125,
+          "hypothesis": "Nila left the bright star beside the door.",
+          "reference_events": [
+            [
+              "substitution",
+              4,
+              "scarf",
+              "star"
+            ]
+          ],
+          "asr_events": [
+            [
+              "substitution",
+              4,
+              "scarf",
+              "star"
+            ]
+          ],
+          "reference_wcpm": 150.96374174417036,
+          "estimated_wcpm": 150.96374174417036
+        },
+        {
+          "id": "en-repetition",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the bright scarf scarf beside the door.",
+          "seconds": 3.6670625,
+          "hypothesis": "Nila left the bright scarf, scarf beside the door.",
+          "reference_events": [
+            [
+              "repetition",
+              4,
+              "",
+              "scarf"
+            ]
+          ],
+          "asr_events": [
+            [
+              "repetition",
+              4,
+              "",
+              "scarf"
+            ]
+          ],
+          "reference_wcpm": 130.89496020315988,
+          "estimated_wcpm": 130.89496020315988
+        },
+        {
+          "id": "en-insertion",
+          "language": "en",
+          "passage": "Nila left the bright scarf beside the door.",
+          "verbatim": "Nila left the very bright scarf beside the door.",
+          "seconds": 3.2,
+          "hypothesis": "Nila left the very bright scarf beside the door.",
+          "reference_events": [
+            [
+              "insertion",
+              3,
+              "",
+              "very"
+            ]
+          ],
+          "asr_events": [
+            [
+              "insertion",
+              3,
+              "",
+              "very"
+            ]
+          ],
+          "reference_wcpm": 150.0,
+          "estimated_wcpm": 150.0
+        },
+        {
+          "id": "hi-clean",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 2.6276875,
+          "hypothesis": "नीला ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल �",
+          "reference_events": [],
+          "asr_events": [
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "ने"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "लाल"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "ने"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "लाल"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "�"
+            ]
+          ],
+          "reference_wcpm": 182.67012344504437,
+          "estimated_wcpm": 68.50129629189163
+        },
+        {
+          "id": "hi-omission",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने बैग दरवाज़े के पास रखा।",
+          "seconds": 2.3258125,
+          "hypothesis": "नीला ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल �",
+          "reference_events": [
+            [
+              "omission",
+              2,
+              "लाल",
+              ""
+            ]
+          ],
+          "asr_events": [
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "ने"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "लाल"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "ने"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "लाल"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "�"
+            ]
+          ],
+          "reference_wcpm": 180.58205465831833,
+          "estimated_wcpm": 77.39230913927928
+        },
+        {
+          "id": "hi-substitution",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने नीला बैग दरवाज़े के पास रखा।",
+          "seconds": 2.6393125,
+          "hypothesis": "नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नीला नी",
+          "reference_events": [
+            [
+              "substitution",
+              2,
+              "लाल",
+              "नीला"
+            ]
+          ],
+          "asr_events": [
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "repetition",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "substitution",
+              1,
+              "ने",
+              "नीला"
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "नीला"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "नीला"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "नीला"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "नीला"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "नीला"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "नी"
+            ]
+          ],
+          "reference_wcpm": 159.13234980700466,
+          "estimated_wcpm": 22.733192829572097
+        },
+        {
+          "id": "hi-repetition",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने लाल लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 3.255125,
+          "hypothesis": "नीला ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल ने लाल �",
+          "reference_events": [
+            [
+              "repetition",
+              2,
+              "",
+              "लाल"
+            ]
+          ],
+          "asr_events": [
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "ने"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "insertion",
+              1,
+              "",
+              "लाल"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "ने"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "लाल"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "ने"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "लाल"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "�"
+            ]
+          ],
+          "reference_wcpm": 147.45977497023924,
+          "estimated_wcpm": 55.29741561383971
+        },
+        {
+          "id": "hi-insertion",
+          "language": "hi",
+          "passage": "नीला ने लाल बैग दरवाज़े के पास रखा।",
+          "verbatim": "नीला ने बड़ा लाल बैग दरवाज़े के पास रखा।",
+          "seconds": 2.9413125,
+          "hypothesis": "नीला नी नीला नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी नी",
+          "reference_events": [
+            [
+              "insertion",
+              2,
+              "",
+              "बड़ा"
+            ]
+          ],
+          "asr_events": [
+            [
+              "insertion",
+              0,
+              "",
+              "नीला"
+            ],
+            [
+              "insertion",
+              0,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "repetition",
+              1,
+              "",
+              "नी"
+            ],
+            [
+              "substitution",
+              1,
+              "ने",
+              "नी"
+            ],
+            [
+              "substitution",
+              2,
+              "लाल",
+              "नी"
+            ],
+            [
+              "substitution",
+              3,
+              "बैग",
+              "नी"
+            ],
+            [
+              "substitution",
+              4,
+              "दरवाज़े",
+              "नी"
+            ],
+            [
+              "substitution",
+              5,
+              "के",
+              "नी"
+            ],
+            [
+              "substitution",
+              6,
+              "पास",
+              "नी"
+            ],
+            [
+              "substitution",
+              7,
+              "रखा",
+              "नी"
+            ]
+          ],
+          "reference_wcpm": 163.19245234907885,
+          "estimated_wcpm": 20.399056543634856
+        }
+      ],
+      "event_scores": {
+        "insertion": {
+          "reference": 2,
+          "predicted": 171,
+          "matched": 1,
+          "precision": 0.005847953216374269,
+          "recall": 0.5,
+          "f1": 0.011560693641618497
+        },
+        "omission": {
+          "reference": 2,
+          "predicted": 1,
+          "matched": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "repetition": {
+          "reference": 2,
+          "predicted": 92,
+          "matched": 1,
+          "precision": 0.010869565217391304,
+          "recall": 0.5,
+          "f1": 0.02127659574468085
+        },
+        "substitution": {
+          "reference": 2,
+          "predicted": 30,
+          "matched": 2,
+          "precision": 0.06666666666666667,
+          "recall": 1.0,
+          "f1": 0.125
+        }
+      },
+      "wcpm_agreement": {
+        "clips": 10,
+        "mean_absolute_error": 58.87134848114679,
+        "mean_signed_error": -58.87134848114679
+      }
+    }
+  }
+}

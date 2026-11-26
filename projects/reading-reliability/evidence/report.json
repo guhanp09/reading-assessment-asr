@@ -1,0 +1,3058 @@
+{
+  "policy": {
+    "min_speakers": 20,
+    "min_miscues": 30,
+    "min_recall": 0.75,
+    "max_wcpm_mae_upper": 4.0,
+    "onset_tolerance_seconds": 0.1,
+    "min_onsets_within_tolerance": 0.8,
+    "bootstrap_samples": 400,
+    "seed": 26,
+    "required_language_noise": [
+      [
+        "hi",
+        "classroom"
+      ],
+      [
+        "hi",
+        "quiet"
+      ],
+      [
+        "mr",
+        "classroom"
+      ],
+      [
+        "mr",
+        "quiet"
+      ],
+      [
+        "ta",
+        "classroom"
+      ],
+      [
+        "ta",
+        "quiet"
+      ],
+      [
+        "te",
+        "classroom"
+      ],
+      [
+        "te",
+        "quiet"
+      ],
+      [
+        "en",
+        "classroom"
+      ],
+      [
+        "en",
+        "quiet"
+      ]
+    ]
+  },
+  "overall": {
+    "clips": 500,
+    "speakers": 125,
+    "miscues": {
+      "reference": 2268,
+      "observed": 1921,
+      "matched": 1830,
+      "precision": 0.9526288391462779,
+      "recall": 0.8068783068783069,
+      "f1": 0.8737168775364049
+    },
+    "by_miscue": {
+      "hesitation": {
+        "reference": 94,
+        "observed": 83,
+        "matched": 83,
+        "precision": 1.0,
+        "recall": 0.8829787234042553,
+        "f1": 0.9378531073446328
+      },
+      "insertion": {
+        "reference": 100,
+        "observed": 82,
+        "matched": 82,
+        "precision": 1.0,
+        "recall": 0.82,
+        "f1": 0.9010989010989011
+      },
+      "omission": {
+        "reference": 878,
+        "observed": 690,
+        "matched": 690,
+        "precision": 1.0,
+        "recall": 0.785876993166287,
+        "f1": 0.8801020408163265
+      },
+      "partial_word": {
+        "reference": 88,
+        "observed": 75,
+        "matched": 75,
+        "precision": 1.0,
+        "recall": 0.8522727272727273,
+        "f1": 0.9202453987730062
+      },
+      "repetition": {
+        "reference": 121,
+        "observed": 200,
+        "matched": 109,
+        "precision": 0.545,
+        "recall": 0.9008264462809917,
+        "f1": 0.6791277258566978
+      },
+      "self_correction": {
+        "reference": 97,
+        "observed": 83,
+        "matched": 83,
+        "precision": 1.0,
+        "recall": 0.8556701030927835,
+        "f1": 0.9222222222222223
+      },
+      "substitution": {
+        "reference": 890,
+        "observed": 708,
+        "matched": 708,
+        "precision": 1.0,
+        "recall": 0.7955056179775281,
+        "f1": 0.886107634543179
+      }
+    },
+    "wcpm": {
+      "mae": 0.8642689888217284,
+      "bias": 0.8642689888217284,
+      "mae_interval_95": [
+        0.6514006765609205,
+        1.100609990269908
+      ],
+      "agreement_limits_95": [
+        -3.259934647150656,
+        4.988472624794113
+      ]
+    },
+    "alignment": {
+      "reference_onsets": 1500,
+      "aligned_onsets": 1418,
+      "tolerance_ms": 100.0,
+      "median_error_ms": 36.5000000000002,
+      "within_tolerance_of_reference": 0.8973333333333333
+    }
+  },
+  "aggregate_gate": {
+    "status": "pass",
+    "reasons": []
+  },
+  "reviewer_agreement": {
+    "clips": 500,
+    "speakers": 125,
+    "miscues": {
+      "reference": 2268,
+      "observed": 2279,
+      "matched": 2183,
+      "precision": 0.9578762615182097,
+      "recall": 0.9625220458553791,
+      "f1": 0.9601935341983725
+    },
+    "by_miscue": {
+      "hesitation": {
+        "reference": 94,
+        "observed": 91,
+        "matched": 91,
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1": 0.9837837837837838
+      },
+      "insertion": {
+        "reference": 100,
+        "observed": 97,
+        "matched": 97,
+        "precision": 1.0,
+        "recall": 0.97,
+        "f1": 0.9847715736040609
+      },
+      "omission": {
+        "reference": 878,
+        "observed": 840,
+        "matched": 840,
+        "precision": 1.0,
+        "recall": 0.9567198177676538,
+        "f1": 0.9778812572759022
+      },
+      "partial_word": {
+        "reference": 88,
+        "observed": 87,
+        "matched": 87,
+        "precision": 1.0,
+        "recall": 0.9886363636363636,
+        "f1": 0.9942857142857143
+      },
+      "repetition": {
+        "reference": 121,
+        "observed": 212,
+        "matched": 116,
+        "precision": 0.5471698113207547,
+        "recall": 0.9586776859504132,
+        "f1": 0.6966966966966966
+      },
+      "self_correction": {
+        "reference": 97,
+        "observed": 92,
+        "matched": 92,
+        "precision": 1.0,
+        "recall": 0.9484536082474226,
+        "f1": 0.9735449735449735
+      },
+      "substitution": {
+        "reference": 890,
+        "observed": 860,
+        "matched": 860,
+        "precision": 1.0,
+        "recall": 0.9662921348314607,
+        "f1": 0.9828571428571429
+      }
+    },
+    "wcpm": {
+      "mae": 0.15781186901100602,
+      "bias": 0.15781186901100602,
+      "mae_interval_95": [
+        0.12222666983495054,
+        0.18969487815821046
+      ],
+      "agreement_limits_95": [
+        -0.655659579893813,
+        0.9712833179158251
+      ]
+    },
+    "alignment": {
+      "reference_onsets": 1500,
+      "aligned_onsets": 1473,
+      "tolerance_ms": 100.0,
+      "median_error_ms": 16.999999999999904,
+      "within_tolerance_of_reference": 0.982
+    }
+  },
+  "slices": [
+    {
+      "slice": {
+        "language": "en"
+      },
+      "metrics": {
+        "clips": 100,
+        "speakers": 25,
+        "miscues": {
+          "reference": 420,
+          "observed": 404,
+          "matched": 390,
+          "precision": 0.9653465346534653,
+          "recall": 0.9285714285714286,
+          "f1": 0.9466019417475728
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 16,
+            "observed": 16,
+            "matched": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 26,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8846153846153846,
+            "f1": 0.9387755102040817
+          },
+          "omission": {
+            "reference": 165,
+            "observed": 155,
+            "matched": 155,
+            "precision": 1.0,
+            "recall": 0.9393939393939394,
+            "f1": 0.96875
+          },
+          "partial_word": {
+            "reference": 17,
+            "observed": 16,
+            "matched": 16,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "repetition": {
+            "reference": 26,
+            "observed": 38,
+            "matched": 24,
+            "precision": 0.631578947368421,
+            "recall": 0.9230769230769231,
+            "f1": 0.75
+          },
+          "self_correction": {
+            "reference": 15,
+            "observed": 14,
+            "matched": 14,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104
+          },
+          "substitution": {
+            "reference": 155,
+            "observed": 142,
+            "matched": 142,
+            "precision": 1.0,
+            "recall": 0.9161290322580645,
+            "f1": 0.9562289562289562
+          }
+        },
+        "wcpm": {
+          "mae": 0.2718922536088201,
+          "bias": 0.2718922536088201,
+          "mae_interval_95": [
+            0.18357870988105332,
+            0.372752024822865
+          ],
+          "agreement_limits_95": [
+            -0.8046066102576047,
+            1.348391117475245
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 300,
+          "aligned_onsets": 292,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.00000000000036,
+          "within_tolerance_of_reference": 0.9733333333333334
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "hi"
+      },
+      "metrics": {
+        "clips": 100,
+        "speakers": 25,
+        "miscues": {
+          "reference": 373,
+          "observed": 368,
+          "matched": 349,
+          "precision": 0.9483695652173914,
+          "recall": 0.935656836461126,
+          "f1": 0.941970310391363
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 19,
+            "observed": 19,
+            "matched": 19,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 22,
+            "observed": 19,
+            "matched": 19,
+            "precision": 1.0,
+            "recall": 0.8636363636363636,
+            "f1": 0.926829268292683
+          },
+          "omission": {
+            "reference": 139,
+            "observed": 129,
+            "matched": 129,
+            "precision": 1.0,
+            "recall": 0.9280575539568345,
+            "f1": 0.9626865671641791
+          },
+          "partial_word": {
+            "reference": 17,
+            "observed": 15,
+            "matched": 15,
+            "precision": 1.0,
+            "recall": 0.8823529411764706,
+            "f1": 0.9375
+          },
+          "repetition": {
+            "reference": 20,
+            "observed": 39,
+            "matched": 20,
+            "precision": 0.5128205128205128,
+            "recall": 1.0,
+            "f1": 0.6779661016949152
+          },
+          "self_correction": {
+            "reference": 22,
+            "observed": 19,
+            "matched": 19,
+            "precision": 1.0,
+            "recall": 0.8636363636363636,
+            "f1": 0.926829268292683
+          },
+          "substitution": {
+            "reference": 134,
+            "observed": 128,
+            "matched": 128,
+            "precision": 1.0,
+            "recall": 0.9552238805970149,
+            "f1": 0.9770992366412213
+          }
+        },
+        "wcpm": {
+          "mae": 0.18130808020513492,
+          "bias": 0.18130808020513492,
+          "mae_interval_95": [
+            0.10037952985271158,
+            0.2561569152395643
+          ],
+          "agreement_limits_95": [
+            -0.6870227242753976,
+            1.0496388846856675
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 300,
+          "aligned_onsets": 291,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 36.00000000000003,
+          "within_tolerance_of_reference": 0.97
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "mr"
+      },
+      "metrics": {
+        "clips": 100,
+        "speakers": 25,
+        "miscues": {
+          "reference": 637,
+          "observed": 323,
+          "matched": 301,
+          "precision": 0.9318885448916409,
+          "recall": 0.4725274725274725,
+          "f1": 0.6270833333333333
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 17,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 0.5294117647058824,
+            "f1": 0.6923076923076923
+          },
+          "insertion": {
+            "reference": 17,
+            "observed": 7,
+            "matched": 7,
+            "precision": 1.0,
+            "recall": 0.4117647058823529,
+            "f1": 0.5833333333333334
+          },
+          "omission": {
+            "reference": 255,
+            "observed": 105,
+            "matched": 105,
+            "precision": 1.0,
+            "recall": 0.4117647058823529,
+            "f1": 0.5833333333333334
+          },
+          "partial_word": {
+            "reference": 18,
+            "observed": 13,
+            "matched": 13,
+            "precision": 1.0,
+            "recall": 0.7222222222222222,
+            "f1": 0.8387096774193549
+          },
+          "repetition": {
+            "reference": 25,
+            "observed": 39,
+            "matched": 17,
+            "precision": 0.4358974358974359,
+            "recall": 0.68,
+            "f1": 0.53125
+          },
+          "self_correction": {
+            "reference": 23,
+            "observed": 14,
+            "matched": 14,
+            "precision": 1.0,
+            "recall": 0.6086956521739131,
+            "f1": 0.7567567567567568
+          },
+          "substitution": {
+            "reference": 282,
+            "observed": 136,
+            "matched": 136,
+            "precision": 1.0,
+            "recall": 0.48226950354609927,
+            "f1": 0.6507177033492823
+          }
+        },
+        "wcpm": {
+          "mae": 3.461479445147697,
+          "bias": 3.461479445147697,
+          "mae_interval_95": [
+            3.1711989503833324,
+            3.7807794996726467
+          ],
+          "agreement_limits_95": [
+            -3.5544996992619478,
+            10.477458589557342
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 300,
+          "aligned_onsets": 254,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 49.49999999999854,
+          "within_tolerance_of_reference": 0.6066666666666667
+        }
+      },
+      "release_gate": {
+        "status": "review",
+        "reasons": [
+          "miscue recall",
+          "aligned onsets within tolerance"
+        ]
+      }
+    },
+    {
+      "slice": {
+        "language": "ta"
+      },
+      "metrics": {
+        "clips": 100,
+        "speakers": 25,
+        "miscues": {
+          "reference": 427,
+          "observed": 426,
+          "matched": 410,
+          "precision": 0.9624413145539906,
+          "recall": 0.9601873536299765,
+          "f1": 0.9613130128956624
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 26,
+            "observed": 26,
+            "matched": 26,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 17,
+            "observed": 17,
+            "matched": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "omission": {
+            "reference": 162,
+            "observed": 153,
+            "matched": 153,
+            "precision": 1.0,
+            "recall": 0.9444444444444444,
+            "f1": 0.9714285714285714
+          },
+          "partial_word": {
+            "reference": 17,
+            "observed": 17,
+            "matched": 17,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 24,
+            "observed": 39,
+            "matched": 23,
+            "precision": 0.5897435897435898,
+            "recall": 0.9583333333333334,
+            "f1": 0.7301587301587301
+          },
+          "self_correction": {
+            "reference": 16,
+            "observed": 16,
+            "matched": 16,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 165,
+            "observed": 158,
+            "matched": 158,
+            "precision": 1.0,
+            "recall": 0.9575757575757575,
+            "f1": 0.978328173374613
+          }
+        },
+        "wcpm": {
+          "mae": 0.18740602230404393,
+          "bias": 0.18740602230404393,
+          "mae_interval_95": [
+            0.11025765657494974,
+            0.28769356078048836
+          ],
+          "agreement_limits_95": [
+            -0.7315254204159982,
+            1.106337465024086
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 300,
+          "aligned_onsets": 292,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.00000000000058,
+          "within_tolerance_of_reference": 0.9733333333333334
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "te"
+      },
+      "metrics": {
+        "clips": 100,
+        "speakers": 25,
+        "miscues": {
+          "reference": 411,
+          "observed": 400,
+          "matched": 380,
+          "precision": 0.95,
+          "recall": 0.9245742092457421,
+          "f1": 0.93711467324291
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 16,
+            "observed": 13,
+            "matched": 13,
+            "precision": 1.0,
+            "recall": 0.8125,
+            "f1": 0.896551724137931
+          },
+          "insertion": {
+            "reference": 18,
+            "observed": 16,
+            "matched": 16,
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353
+          },
+          "omission": {
+            "reference": 157,
+            "observed": 148,
+            "matched": 148,
+            "precision": 1.0,
+            "recall": 0.9426751592356688,
+            "f1": 0.9704918032786886
+          },
+          "partial_word": {
+            "reference": 19,
+            "observed": 14,
+            "matched": 14,
+            "precision": 1.0,
+            "recall": 0.7368421052631579,
+            "f1": 0.8484848484848485
+          },
+          "repetition": {
+            "reference": 26,
+            "observed": 45,
+            "matched": 25,
+            "precision": 0.5555555555555556,
+            "recall": 0.9615384615384616,
+            "f1": 0.704225352112676
+          },
+          "self_correction": {
+            "reference": 21,
+            "observed": 20,
+            "matched": 20,
+            "precision": 1.0,
+            "recall": 0.9523809523809523,
+            "f1": 0.975609756097561
+          },
+          "substitution": {
+            "reference": 154,
+            "observed": 144,
+            "matched": 144,
+            "precision": 1.0,
+            "recall": 0.935064935064935,
+            "f1": 0.9664429530201343
+          }
+        },
+        "wcpm": {
+          "mae": 0.2192591428429462,
+          "bias": 0.2192591428429462,
+          "mae_interval_95": [
+            0.11900678127594137,
+            0.3229696529680256
+          ],
+          "agreement_limits_95": [
+            -0.7868145413208449,
+            1.2253328270067374
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 300,
+          "aligned_onsets": 289,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.99999999999981,
+          "within_tolerance_of_reference": 0.9633333333333334
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "age_band": "early"
+      },
+      "metrics": {
+        "clips": 260,
+        "speakers": 65,
+        "miscues": {
+          "reference": 1182,
+          "observed": 997,
+          "matched": 952,
+          "precision": 0.954864593781344,
+          "recall": 0.805414551607445,
+          "f1": 0.8737953189536485
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 50,
+            "observed": 46,
+            "matched": 46,
+            "precision": 1.0,
+            "recall": 0.92,
+            "f1": 0.9583333333333334
+          },
+          "insertion": {
+            "reference": 51,
+            "observed": 39,
+            "matched": 39,
+            "precision": 1.0,
+            "recall": 0.7647058823529411,
+            "f1": 0.8666666666666667
+          },
+          "omission": {
+            "reference": 466,
+            "observed": 367,
+            "matched": 367,
+            "precision": 1.0,
+            "recall": 0.7875536480686696,
+            "f1": 0.8811524609843937
+          },
+          "partial_word": {
+            "reference": 42,
+            "observed": 38,
+            "matched": 38,
+            "precision": 1.0,
+            "recall": 0.9047619047619048,
+            "f1": 0.95
+          },
+          "repetition": {
+            "reference": 62,
+            "observed": 100,
+            "matched": 55,
+            "precision": 0.55,
+            "recall": 0.8870967741935484,
+            "f1": 0.6790123456790124
+          },
+          "self_correction": {
+            "reference": 55,
+            "observed": 47,
+            "matched": 47,
+            "precision": 1.0,
+            "recall": 0.8545454545454545,
+            "f1": 0.9215686274509803
+          },
+          "substitution": {
+            "reference": 456,
+            "observed": 360,
+            "matched": 360,
+            "precision": 1.0,
+            "recall": 0.7894736842105263,
+            "f1": 0.8823529411764706
+          }
+        },
+        "wcpm": {
+          "mae": 0.8764636030077595,
+          "bias": 0.8764636030077595,
+          "mae_interval_95": [
+            0.5392974120415363,
+            1.200570948133572
+          ],
+          "agreement_limits_95": [
+            -3.3022521348084277,
+            5.055179340823947
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 780,
+          "aligned_onsets": 736,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 36.99999999999992,
+          "within_tolerance_of_reference": 0.9
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "age_band": "later"
+      },
+      "metrics": {
+        "clips": 240,
+        "speakers": 60,
+        "miscues": {
+          "reference": 1086,
+          "observed": 924,
+          "matched": 878,
+          "precision": 0.9502164502164502,
+          "recall": 0.8084714548802947,
+          "f1": 0.8736318407960199
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 44,
+            "observed": 37,
+            "matched": 37,
+            "precision": 1.0,
+            "recall": 0.8409090909090909,
+            "f1": 0.9135802469135802
+          },
+          "insertion": {
+            "reference": 49,
+            "observed": 43,
+            "matched": 43,
+            "precision": 1.0,
+            "recall": 0.8775510204081632,
+            "f1": 0.9347826086956522
+          },
+          "omission": {
+            "reference": 412,
+            "observed": 323,
+            "matched": 323,
+            "precision": 1.0,
+            "recall": 0.7839805825242718,
+            "f1": 0.8789115646258503
+          },
+          "partial_word": {
+            "reference": 46,
+            "observed": 37,
+            "matched": 37,
+            "precision": 1.0,
+            "recall": 0.8043478260869565,
+            "f1": 0.891566265060241
+          },
+          "repetition": {
+            "reference": 59,
+            "observed": 100,
+            "matched": 54,
+            "precision": 0.54,
+            "recall": 0.9152542372881356,
+            "f1": 0.6792452830188679
+          },
+          "self_correction": {
+            "reference": 42,
+            "observed": 36,
+            "matched": 36,
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1": 0.9230769230769231
+          },
+          "substitution": {
+            "reference": 434,
+            "observed": 348,
+            "matched": 348,
+            "precision": 1.0,
+            "recall": 0.8018433179723502,
+            "f1": 0.8900255754475703
+          }
+        },
+        "wcpm": {
+          "mae": 0.8510581567868615,
+          "bias": 0.8510581567868615,
+          "mae_interval_95": [
+            0.5275525709315043,
+            1.1783201760137243
+          ],
+          "agreement_limits_95": [
+            -3.221833153116908,
+            4.923949466690631
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 720,
+          "aligned_onsets": 682,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 36.000000000001364,
+          "within_tolerance_of_reference": 0.8944444444444445
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "reading_level": "beginning"
+      },
+      "metrics": {
+        "clips": 180,
+        "speakers": 45,
+        "miscues": {
+          "reference": 786,
+          "observed": 673,
+          "matched": 635,
+          "precision": 0.9435364041604755,
+          "recall": 0.8078880407124682,
+          "f1": 0.8704592186429061
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 34,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "insertion": {
+            "reference": 39,
+            "observed": 31,
+            "matched": 31,
+            "precision": 1.0,
+            "recall": 0.7948717948717948,
+            "f1": 0.8857142857142857
+          },
+          "omission": {
+            "reference": 310,
+            "observed": 239,
+            "matched": 239,
+            "precision": 1.0,
+            "recall": 0.7709677419354839,
+            "f1": 0.8706739526411658
+          },
+          "partial_word": {
+            "reference": 27,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8518518518518519,
+            "f1": 0.92
+          },
+          "repetition": {
+            "reference": 43,
+            "observed": 76,
+            "matched": 38,
+            "precision": 0.5,
+            "recall": 0.8837209302325582,
+            "f1": 0.6386554621848739
+          },
+          "self_correction": {
+            "reference": 37,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.8648648648648649,
+            "f1": 0.927536231884058
+          },
+          "substitution": {
+            "reference": 296,
+            "observed": 240,
+            "matched": 240,
+            "precision": 1.0,
+            "recall": 0.8108108108108109,
+            "f1": 0.8955223880597015
+          }
+        },
+        "wcpm": {
+          "mae": 0.8551263964368176,
+          "bias": 0.8551263964368176,
+          "mae_interval_95": [
+            0.4568229855248886,
+            1.266632326120043
+          ],
+          "agreement_limits_95": [
+            -3.494710224031464,
+            5.2049630169051
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 540,
+          "aligned_onsets": 513,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.9999999999997,
+          "within_tolerance_of_reference": 0.8962962962962963
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "reading_level": "developing"
+      },
+      "metrics": {
+        "clips": 160,
+        "speakers": 40,
+        "miscues": {
+          "reference": 741,
+          "observed": 624,
+          "matched": 599,
+          "precision": 0.9599358974358975,
+          "recall": 0.8083670715249662,
+          "f1": 0.8776556776556776
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 29,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.7931034482758621,
+            "f1": 0.8846153846153846
+          },
+          "insertion": {
+            "reference": 33,
+            "observed": 28,
+            "matched": 28,
+            "precision": 1.0,
+            "recall": 0.8484848484848485,
+            "f1": 0.9180327868852459
+          },
+          "omission": {
+            "reference": 298,
+            "observed": 233,
+            "matched": 233,
+            "precision": 1.0,
+            "recall": 0.7818791946308725,
+            "f1": 0.8775894538606404
+          },
+          "partial_word": {
+            "reference": 28,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8214285714285714,
+            "f1": 0.9019607843137255
+          },
+          "repetition": {
+            "reference": 40,
+            "observed": 61,
+            "matched": 36,
+            "precision": 0.5901639344262295,
+            "recall": 0.9,
+            "f1": 0.7128712871287128
+          },
+          "self_correction": {
+            "reference": 30,
+            "observed": 27,
+            "matched": 27,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315
+          },
+          "substitution": {
+            "reference": 283,
+            "observed": 229,
+            "matched": 229,
+            "precision": 1.0,
+            "recall": 0.8091872791519434,
+            "f1": 0.89453125
+          }
+        },
+        "wcpm": {
+          "mae": 0.8470073608906724,
+          "bias": 0.8470073608906724,
+          "mae_interval_95": [
+            0.4896126494126228,
+            1.2379246374015183
+          ],
+          "agreement_limits_95": [
+            -3.116782073220893,
+            4.810796795002238
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 480,
+          "aligned_onsets": 457,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.000000000000256,
+          "within_tolerance_of_reference": 0.9083333333333333
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "reading_level": "fluent"
+      },
+      "metrics": {
+        "clips": 160,
+        "speakers": 40,
+        "miscues": {
+          "reference": 741,
+          "observed": 624,
+          "matched": 596,
+          "precision": 0.9551282051282052,
+          "recall": 0.8043184885290149,
+          "f1": 0.8732600732600733
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 31,
+            "observed": 28,
+            "matched": 28,
+            "precision": 1.0,
+            "recall": 0.9032258064516129,
+            "f1": 0.9491525423728814
+          },
+          "insertion": {
+            "reference": 28,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8214285714285714,
+            "f1": 0.9019607843137255
+          },
+          "omission": {
+            "reference": 270,
+            "observed": 218,
+            "matched": 218,
+            "precision": 1.0,
+            "recall": 0.8074074074074075,
+            "f1": 0.8934426229508197
+          },
+          "partial_word": {
+            "reference": 33,
+            "observed": 29,
+            "matched": 29,
+            "precision": 1.0,
+            "recall": 0.8787878787878788,
+            "f1": 0.9354838709677419
+          },
+          "repetition": {
+            "reference": 38,
+            "observed": 63,
+            "matched": 35,
+            "precision": 0.5555555555555556,
+            "recall": 0.9210526315789473,
+            "f1": 0.693069306930693
+          },
+          "self_correction": {
+            "reference": 30,
+            "observed": 24,
+            "matched": 24,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888
+          },
+          "substitution": {
+            "reference": 311,
+            "observed": 239,
+            "matched": 239,
+            "precision": 1.0,
+            "recall": 0.7684887459807074,
+            "f1": 0.8690909090909091
+          }
+        },
+        "wcpm": {
+          "mae": 0.8918160331858092,
+          "bias": 0.8918160331858092,
+          "mae_interval_95": [
+            0.48497696821543584,
+            1.3395899815476013
+          ],
+          "agreement_limits_95": [
+            -3.153360980327803,
+            4.936993046699421
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 480,
+          "aligned_onsets": 448,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 32.999999999999915,
+          "within_tolerance_of_reference": 0.8875
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "accent": "variant-a"
+      },
+      "metrics": {
+        "clips": 320,
+        "speakers": 80,
+        "miscues": {
+          "reference": 1482,
+          "observed": 1248,
+          "matched": 1195,
+          "precision": 0.9575320512820513,
+          "recall": 0.8063427800269906,
+          "f1": 0.8754578754578755
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 60,
+            "observed": 51,
+            "matched": 51,
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.918918918918919
+          },
+          "insertion": {
+            "reference": 61,
+            "observed": 51,
+            "matched": 51,
+            "precision": 1.0,
+            "recall": 0.8360655737704918,
+            "f1": 0.9107142857142857
+          },
+          "omission": {
+            "reference": 568,
+            "observed": 451,
+            "matched": 451,
+            "precision": 1.0,
+            "recall": 0.7940140845070423,
+            "f1": 0.8851815505397449
+          },
+          "partial_word": {
+            "reference": 61,
+            "observed": 52,
+            "matched": 52,
+            "precision": 1.0,
+            "recall": 0.8524590163934426,
+            "f1": 0.9203539823008849
+          },
+          "repetition": {
+            "reference": 78,
+            "observed": 124,
+            "matched": 71,
+            "precision": 0.5725806451612904,
+            "recall": 0.9102564102564102,
+            "f1": 0.7029702970297029
+          },
+          "self_correction": {
+            "reference": 60,
+            "observed": 51,
+            "matched": 51,
+            "precision": 1.0,
+            "recall": 0.85,
+            "f1": 0.918918918918919
+          },
+          "substitution": {
+            "reference": 594,
+            "observed": 468,
+            "matched": 468,
+            "precision": 1.0,
+            "recall": 0.7878787878787878,
+            "f1": 0.8813559322033898
+          }
+        },
+        "wcpm": {
+          "mae": 0.8694116970382408,
+          "bias": 0.8694116970382408,
+          "mae_interval_95": [
+            0.6075933198114999,
+            1.146155187387823
+          ],
+          "agreement_limits_95": [
+            -3.129238300246449,
+            4.868061694322931
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 960,
+          "aligned_onsets": 905,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 35.99999999999959,
+          "within_tolerance_of_reference": 0.8979166666666667
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "accent": "variant-b"
+      },
+      "metrics": {
+        "clips": 180,
+        "speakers": 45,
+        "miscues": {
+          "reference": 786,
+          "observed": 673,
+          "matched": 635,
+          "precision": 0.9435364041604755,
+          "recall": 0.8078880407124682,
+          "f1": 0.8704592186429061
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 34,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "insertion": {
+            "reference": 39,
+            "observed": 31,
+            "matched": 31,
+            "precision": 1.0,
+            "recall": 0.7948717948717948,
+            "f1": 0.8857142857142857
+          },
+          "omission": {
+            "reference": 310,
+            "observed": 239,
+            "matched": 239,
+            "precision": 1.0,
+            "recall": 0.7709677419354839,
+            "f1": 0.8706739526411658
+          },
+          "partial_word": {
+            "reference": 27,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8518518518518519,
+            "f1": 0.92
+          },
+          "repetition": {
+            "reference": 43,
+            "observed": 76,
+            "matched": 38,
+            "precision": 0.5,
+            "recall": 0.8837209302325582,
+            "f1": 0.6386554621848739
+          },
+          "self_correction": {
+            "reference": 37,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.8648648648648649,
+            "f1": 0.927536231884058
+          },
+          "substitution": {
+            "reference": 296,
+            "observed": 240,
+            "matched": 240,
+            "precision": 1.0,
+            "recall": 0.8108108108108109,
+            "f1": 0.8955223880597015
+          }
+        },
+        "wcpm": {
+          "mae": 0.8551263964368176,
+          "bias": 0.8551263964368176,
+          "mae_interval_95": [
+            0.4568229855248886,
+            1.266632326120043
+          ],
+          "agreement_limits_95": [
+            -3.494710224031464,
+            5.2049630169051
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 540,
+          "aligned_onsets": 513,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.9999999999997,
+          "within_tolerance_of_reference": 0.8962962962962963
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "gender": "group-a"
+      },
+      "metrics": {
+        "clips": 180,
+        "speakers": 45,
+        "miscues": {
+          "reference": 786,
+          "observed": 673,
+          "matched": 635,
+          "precision": 0.9435364041604755,
+          "recall": 0.8078880407124682,
+          "f1": 0.8704592186429061
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 34,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.9411764705882353,
+            "f1": 0.9696969696969697
+          },
+          "insertion": {
+            "reference": 39,
+            "observed": 31,
+            "matched": 31,
+            "precision": 1.0,
+            "recall": 0.7948717948717948,
+            "f1": 0.8857142857142857
+          },
+          "omission": {
+            "reference": 310,
+            "observed": 239,
+            "matched": 239,
+            "precision": 1.0,
+            "recall": 0.7709677419354839,
+            "f1": 0.8706739526411658
+          },
+          "partial_word": {
+            "reference": 27,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8518518518518519,
+            "f1": 0.92
+          },
+          "repetition": {
+            "reference": 43,
+            "observed": 76,
+            "matched": 38,
+            "precision": 0.5,
+            "recall": 0.8837209302325582,
+            "f1": 0.6386554621848739
+          },
+          "self_correction": {
+            "reference": 37,
+            "observed": 32,
+            "matched": 32,
+            "precision": 1.0,
+            "recall": 0.8648648648648649,
+            "f1": 0.927536231884058
+          },
+          "substitution": {
+            "reference": 296,
+            "observed": 240,
+            "matched": 240,
+            "precision": 1.0,
+            "recall": 0.8108108108108109,
+            "f1": 0.8955223880597015
+          }
+        },
+        "wcpm": {
+          "mae": 0.8551263964368176,
+          "bias": 0.8551263964368176,
+          "mae_interval_95": [
+            0.4568229855248886,
+            1.266632326120043
+          ],
+          "agreement_limits_95": [
+            -3.494710224031464,
+            5.2049630169051
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 540,
+          "aligned_onsets": 513,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.9999999999997,
+          "within_tolerance_of_reference": 0.8962962962962963
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "gender": "group-b"
+      },
+      "metrics": {
+        "clips": 160,
+        "speakers": 40,
+        "miscues": {
+          "reference": 741,
+          "observed": 624,
+          "matched": 599,
+          "precision": 0.9599358974358975,
+          "recall": 0.8083670715249662,
+          "f1": 0.8776556776556776
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 29,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.7931034482758621,
+            "f1": 0.8846153846153846
+          },
+          "insertion": {
+            "reference": 33,
+            "observed": 28,
+            "matched": 28,
+            "precision": 1.0,
+            "recall": 0.8484848484848485,
+            "f1": 0.9180327868852459
+          },
+          "omission": {
+            "reference": 298,
+            "observed": 233,
+            "matched": 233,
+            "precision": 1.0,
+            "recall": 0.7818791946308725,
+            "f1": 0.8775894538606404
+          },
+          "partial_word": {
+            "reference": 28,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8214285714285714,
+            "f1": 0.9019607843137255
+          },
+          "repetition": {
+            "reference": 40,
+            "observed": 61,
+            "matched": 36,
+            "precision": 0.5901639344262295,
+            "recall": 0.9,
+            "f1": 0.7128712871287128
+          },
+          "self_correction": {
+            "reference": 30,
+            "observed": 27,
+            "matched": 27,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315
+          },
+          "substitution": {
+            "reference": 283,
+            "observed": 229,
+            "matched": 229,
+            "precision": 1.0,
+            "recall": 0.8091872791519434,
+            "f1": 0.89453125
+          }
+        },
+        "wcpm": {
+          "mae": 0.8470073608906724,
+          "bias": 0.8470073608906724,
+          "mae_interval_95": [
+            0.4896126494126228,
+            1.2379246374015183
+          ],
+          "agreement_limits_95": [
+            -3.116782073220893,
+            4.810796795002238
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 480,
+          "aligned_onsets": 457,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.000000000000256,
+          "within_tolerance_of_reference": 0.9083333333333333
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "gender": "undisclosed"
+      },
+      "metrics": {
+        "clips": 160,
+        "speakers": 40,
+        "miscues": {
+          "reference": 741,
+          "observed": 624,
+          "matched": 596,
+          "precision": 0.9551282051282052,
+          "recall": 0.8043184885290149,
+          "f1": 0.8732600732600733
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 31,
+            "observed": 28,
+            "matched": 28,
+            "precision": 1.0,
+            "recall": 0.9032258064516129,
+            "f1": 0.9491525423728814
+          },
+          "insertion": {
+            "reference": 28,
+            "observed": 23,
+            "matched": 23,
+            "precision": 1.0,
+            "recall": 0.8214285714285714,
+            "f1": 0.9019607843137255
+          },
+          "omission": {
+            "reference": 270,
+            "observed": 218,
+            "matched": 218,
+            "precision": 1.0,
+            "recall": 0.8074074074074075,
+            "f1": 0.8934426229508197
+          },
+          "partial_word": {
+            "reference": 33,
+            "observed": 29,
+            "matched": 29,
+            "precision": 1.0,
+            "recall": 0.8787878787878788,
+            "f1": 0.9354838709677419
+          },
+          "repetition": {
+            "reference": 38,
+            "observed": 63,
+            "matched": 35,
+            "precision": 0.5555555555555556,
+            "recall": 0.9210526315789473,
+            "f1": 0.693069306930693
+          },
+          "self_correction": {
+            "reference": 30,
+            "observed": 24,
+            "matched": 24,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888
+          },
+          "substitution": {
+            "reference": 311,
+            "observed": 239,
+            "matched": 239,
+            "precision": 1.0,
+            "recall": 0.7684887459807074,
+            "f1": 0.8690909090909091
+          }
+        },
+        "wcpm": {
+          "mae": 0.8918160331858092,
+          "bias": 0.8918160331858092,
+          "mae_interval_95": [
+            0.48497696821543584,
+            1.3395899815476013
+          ],
+          "agreement_limits_95": [
+            -3.153360980327803,
+            4.936993046699421
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 480,
+          "aligned_onsets": 448,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 32.999999999999915,
+          "within_tolerance_of_reference": 0.8875
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "device": "phone"
+      },
+      "metrics": {
+        "clips": 250,
+        "speakers": 125,
+        "miscues": {
+          "reference": 1124,
+          "observed": 960,
+          "matched": 913,
+          "precision": 0.9510416666666667,
+          "recall": 0.8122775800711743,
+          "f1": 0.8761996161228407
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 46,
+            "observed": 40,
+            "matched": 40,
+            "precision": 1.0,
+            "recall": 0.8695652173913043,
+            "f1": 0.9302325581395349
+          },
+          "insertion": {
+            "reference": 56,
+            "observed": 45,
+            "matched": 45,
+            "precision": 1.0,
+            "recall": 0.8035714285714286,
+            "f1": 0.8910891089108911
+          },
+          "omission": {
+            "reference": 428,
+            "observed": 343,
+            "matched": 343,
+            "precision": 1.0,
+            "recall": 0.8014018691588785,
+            "f1": 0.8897535667963683
+          },
+          "partial_word": {
+            "reference": 44,
+            "observed": 41,
+            "matched": 41,
+            "precision": 1.0,
+            "recall": 0.9318181818181818,
+            "f1": 0.9647058823529412
+          },
+          "repetition": {
+            "reference": 61,
+            "observed": 103,
+            "matched": 56,
+            "precision": 0.5436893203883495,
+            "recall": 0.9180327868852459,
+            "f1": 0.6829268292682927
+          },
+          "self_correction": {
+            "reference": 43,
+            "observed": 37,
+            "matched": 37,
+            "precision": 1.0,
+            "recall": 0.8604651162790697,
+            "f1": 0.925
+          },
+          "substitution": {
+            "reference": 446,
+            "observed": 351,
+            "matched": 351,
+            "precision": 1.0,
+            "recall": 0.7869955156950673,
+            "f1": 0.8808030112923463
+          }
+        },
+        "wcpm": {
+          "mae": 0.8362429355599279,
+          "bias": 0.8362429355599279,
+          "mae_interval_95": [
+            0.602227920340828,
+            1.0644706016332732
+          ],
+          "agreement_limits_95": [
+            -3.184798555552648,
+            4.8572844266725035
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 750,
+          "aligned_onsets": 711,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 35.99999999999959,
+          "within_tolerance_of_reference": 0.9013333333333333
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "device": "tablet"
+      },
+      "metrics": {
+        "clips": 250,
+        "speakers": 125,
+        "miscues": {
+          "reference": 1144,
+          "observed": 961,
+          "matched": 917,
+          "precision": 0.9542143600416233,
+          "recall": 0.8015734265734266,
+          "f1": 0.8712589073634204
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 48,
+            "observed": 43,
+            "matched": 43,
+            "precision": 1.0,
+            "recall": 0.8958333333333334,
+            "f1": 0.945054945054945
+          },
+          "insertion": {
+            "reference": 44,
+            "observed": 37,
+            "matched": 37,
+            "precision": 1.0,
+            "recall": 0.8409090909090909,
+            "f1": 0.9135802469135802
+          },
+          "omission": {
+            "reference": 450,
+            "observed": 347,
+            "matched": 347,
+            "precision": 1.0,
+            "recall": 0.7711111111111111,
+            "f1": 0.8707653701380176
+          },
+          "partial_word": {
+            "reference": 44,
+            "observed": 34,
+            "matched": 34,
+            "precision": 1.0,
+            "recall": 0.7727272727272727,
+            "f1": 0.8717948717948718
+          },
+          "repetition": {
+            "reference": 60,
+            "observed": 97,
+            "matched": 53,
+            "precision": 0.5463917525773195,
+            "recall": 0.8833333333333333,
+            "f1": 0.6751592356687898
+          },
+          "self_correction": {
+            "reference": 54,
+            "observed": 46,
+            "matched": 46,
+            "precision": 1.0,
+            "recall": 0.8518518518518519,
+            "f1": 0.92
+          },
+          "substitution": {
+            "reference": 444,
+            "observed": 357,
+            "matched": 357,
+            "precision": 1.0,
+            "recall": 0.8040540540540541,
+            "f1": 0.8913857677902621
+          }
+        },
+        "wcpm": {
+          "mae": 0.8922950420835289,
+          "bias": 0.8922950420835289,
+          "mae_interval_95": [
+            0.6513155729126886,
+            1.1449981802325175
+          ],
+          "agreement_limits_95": [
+            -3.339913243086458,
+            5.124503327253516
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 750,
+          "aligned_onsets": 707,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.000000000000256,
+          "within_tolerance_of_reference": 0.8933333333333333
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 250,
+        "speakers": 125,
+        "miscues": {
+          "reference": 1237,
+          "observed": 914,
+          "matched": 866,
+          "precision": 0.9474835886214442,
+          "recall": 0.7000808407437349,
+          "f1": 0.805206880520688
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 46,
+            "observed": 38,
+            "matched": 38,
+            "precision": 1.0,
+            "recall": 0.8260869565217391,
+            "f1": 0.9047619047619048
+          },
+          "insertion": {
+            "reference": 52,
+            "observed": 39,
+            "matched": 39,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "omission": {
+            "reference": 473,
+            "observed": 313,
+            "matched": 313,
+            "precision": 1.0,
+            "recall": 0.6617336152219874,
+            "f1": 0.7964376590330788
+          },
+          "partial_word": {
+            "reference": 43,
+            "observed": 33,
+            "matched": 33,
+            "precision": 1.0,
+            "recall": 0.7674418604651163,
+            "f1": 0.868421052631579
+          },
+          "repetition": {
+            "reference": 59,
+            "observed": 96,
+            "matched": 48,
+            "precision": 0.5,
+            "recall": 0.8135593220338984,
+            "f1": 0.6193548387096774
+          },
+          "self_correction": {
+            "reference": 50,
+            "observed": 42,
+            "matched": 42,
+            "precision": 1.0,
+            "recall": 0.84,
+            "f1": 0.9130434782608695
+          },
+          "substitution": {
+            "reference": 514,
+            "observed": 353,
+            "matched": 353,
+            "precision": 1.0,
+            "recall": 0.6867704280155642,
+            "f1": 0.8143021914648212
+          }
+        },
+        "wcpm": {
+          "mae": 1.5025174703782582,
+          "bias": 1.5025174703782582,
+          "mae_interval_95": [
+            1.0902441558871403,
+            1.982335889284937
+          ],
+          "agreement_limits_95": [
+            -3.9614670862501047,
+            6.966502027006621
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 750,
+          "aligned_onsets": 683,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 40.99999999999993,
+          "within_tolerance_of_reference": 0.8146666666666667
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 250,
+        "speakers": 125,
+        "miscues": {
+          "reference": 1031,
+          "observed": 1007,
+          "matched": 964,
+          "precision": 0.9572989076464746,
+          "recall": 0.9350145489815713,
+          "f1": 0.9460255152109912
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 48,
+            "observed": 45,
+            "matched": 45,
+            "precision": 1.0,
+            "recall": 0.9375,
+            "f1": 0.967741935483871
+          },
+          "insertion": {
+            "reference": 48,
+            "observed": 43,
+            "matched": 43,
+            "precision": 1.0,
+            "recall": 0.8958333333333334,
+            "f1": 0.945054945054945
+          },
+          "omission": {
+            "reference": 405,
+            "observed": 377,
+            "matched": 377,
+            "precision": 1.0,
+            "recall": 0.9308641975308642,
+            "f1": 0.9641943734015346
+          },
+          "partial_word": {
+            "reference": 45,
+            "observed": 42,
+            "matched": 42,
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104
+          },
+          "repetition": {
+            "reference": 62,
+            "observed": 104,
+            "matched": 61,
+            "precision": 0.5865384615384616,
+            "recall": 0.9838709677419355,
+            "f1": 0.7349397590361446
+          },
+          "self_correction": {
+            "reference": 47,
+            "observed": 41,
+            "matched": 41,
+            "precision": 1.0,
+            "recall": 0.8723404255319149,
+            "f1": 0.9318181818181818
+          },
+          "substitution": {
+            "reference": 376,
+            "observed": 355,
+            "matched": 355,
+            "precision": 1.0,
+            "recall": 0.9441489361702128,
+            "f1": 0.9712722298221614
+          }
+        },
+        "wcpm": {
+          "mae": 0.22602050726519873,
+          "bias": 0.22602050726519873,
+          "mae_interval_95": [
+            0.17038870197793005,
+            0.2931442752258585
+          ],
+          "agreement_limits_95": [
+            -0.8174769154626061,
+            1.2695179299930035
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 750,
+          "aligned_onsets": 735,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.99999999999892,
+          "within_tolerance_of_reference": 0.98
+        }
+      },
+      "release_gate": null
+    },
+    {
+      "slice": {
+        "language": "en",
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 202,
+          "observed": 203,
+          "matched": 193,
+          "precision": 0.9507389162561576,
+          "recall": 0.9554455445544554,
+          "f1": 0.9530864197530864
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 12,
+            "observed": 12,
+            "matched": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 14,
+            "observed": 14,
+            "matched": 14,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "omission": {
+            "reference": 77,
+            "observed": 73,
+            "matched": 73,
+            "precision": 1.0,
+            "recall": 0.948051948051948,
+            "f1": 0.9733333333333334
+          },
+          "partial_word": {
+            "reference": 5,
+            "observed": 5,
+            "matched": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 9,
+            "observed": 18,
+            "matched": 8,
+            "precision": 0.4444444444444444,
+            "recall": 0.8888888888888888,
+            "f1": 0.5925925925925926
+          },
+          "self_correction": {
+            "reference": 10,
+            "observed": 10,
+            "matched": 10,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 75,
+            "observed": 71,
+            "matched": 71,
+            "precision": 1.0,
+            "recall": 0.9466666666666667,
+            "f1": 0.9726027397260274
+          }
+        },
+        "wcpm": {
+          "mae": 0.1936204024173469,
+          "bias": 0.1936204024173469,
+          "mae_interval_95": [
+            0.0902923020368707,
+            0.29592713676086785
+          ],
+          "agreement_limits_95": [
+            -0.6878993140234758,
+            1.0751401188581697
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 147,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 31.00000000000014,
+          "within_tolerance_of_reference": 0.98
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "en",
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 218,
+          "observed": 201,
+          "matched": 197,
+          "precision": 0.9800995024875622,
+          "recall": 0.9036697247706422,
+          "f1": 0.9403341288782816
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 4,
+            "observed": 4,
+            "matched": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 12,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "omission": {
+            "reference": 88,
+            "observed": 82,
+            "matched": 82,
+            "precision": 1.0,
+            "recall": 0.9318181818181818,
+            "f1": 0.9647058823529412
+          },
+          "partial_word": {
+            "reference": 12,
+            "observed": 11,
+            "matched": 11,
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "f1": 0.9565217391304348
+          },
+          "repetition": {
+            "reference": 17,
+            "observed": 20,
+            "matched": 16,
+            "precision": 0.8,
+            "recall": 0.9411764705882353,
+            "f1": 0.8648648648648649
+          },
+          "self_correction": {
+            "reference": 5,
+            "observed": 4,
+            "matched": 4,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888
+          },
+          "substitution": {
+            "reference": 80,
+            "observed": 71,
+            "matched": 71,
+            "precision": 1.0,
+            "recall": 0.8875,
+            "f1": 0.9403973509933775
+          }
+        },
+        "wcpm": {
+          "mae": 0.35016410480029325,
+          "bias": 0.35016410480029325,
+          "mae_interval_95": [
+            0.19725826540473235,
+            0.5045998971156326
+          ],
+          "agreement_limits_95": [
+            -0.8811932637382973,
+            1.5815214733388838
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 145,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.00000000000125,
+          "within_tolerance_of_reference": 0.9666666666666667
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "hi",
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 187,
+          "observed": 183,
+          "matched": 176,
+          "precision": 0.9617486338797814,
+          "recall": 0.9411764705882353,
+          "f1": 0.9513513513513514
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 6,
+            "observed": 6,
+            "matched": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 14,
+            "observed": 11,
+            "matched": 11,
+            "precision": 1.0,
+            "recall": 0.7857142857142857,
+            "f1": 0.88
+          },
+          "omission": {
+            "reference": 65,
+            "observed": 62,
+            "matched": 62,
+            "precision": 1.0,
+            "recall": 0.9538461538461539,
+            "f1": 0.9763779527559056
+          },
+          "partial_word": {
+            "reference": 8,
+            "observed": 6,
+            "matched": 6,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "repetition": {
+            "reference": 10,
+            "observed": 17,
+            "matched": 10,
+            "precision": 0.5882352941176471,
+            "recall": 1.0,
+            "f1": 0.7407407407407407
+          },
+          "self_correction": {
+            "reference": 12,
+            "observed": 12,
+            "matched": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 72,
+            "observed": 69,
+            "matched": 69,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191
+          }
+        },
+        "wcpm": {
+          "mae": 0.1328858098072527,
+          "bias": 0.1328858098072527,
+          "mae_interval_95": [
+            0.04757643268988144,
+            0.22942012336452783
+          ],
+          "agreement_limits_95": [
+            -0.5828232353274404,
+            0.8485948549419459
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 144,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 38.9999999999997,
+          "within_tolerance_of_reference": 0.96
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "hi",
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 186,
+          "observed": 185,
+          "matched": 173,
+          "precision": 0.9351351351351351,
+          "recall": 0.9301075268817204,
+          "f1": 0.9326145552560647
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 13,
+            "observed": 13,
+            "matched": 13,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 8,
+            "observed": 8,
+            "matched": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "omission": {
+            "reference": 74,
+            "observed": 67,
+            "matched": 67,
+            "precision": 1.0,
+            "recall": 0.9054054054054054,
+            "f1": 0.950354609929078
+          },
+          "partial_word": {
+            "reference": 9,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 10,
+            "observed": 22,
+            "matched": 10,
+            "precision": 0.45454545454545453,
+            "recall": 1.0,
+            "f1": 0.625
+          },
+          "self_correction": {
+            "reference": 10,
+            "observed": 7,
+            "matched": 7,
+            "precision": 1.0,
+            "recall": 0.7,
+            "f1": 0.8235294117647058
+          },
+          "substitution": {
+            "reference": 62,
+            "observed": 59,
+            "matched": 59,
+            "precision": 1.0,
+            "recall": 0.9516129032258065,
+            "f1": 0.9752066115702479
+          }
+        },
+        "wcpm": {
+          "mae": 0.22973035060301716,
+          "bias": 0.22973035060301716,
+          "mae_interval_95": [
+            0.09478589167290179,
+            0.35036050838891747
+          ],
+          "agreement_limits_95": [
+            -0.7666443185525479,
+            1.2261050197585823
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 147,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 34.000000000000256,
+          "within_tolerance_of_reference": 0.98
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "mr",
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 441,
+          "observed": 125,
+          "matched": 115,
+          "precision": 0.92,
+          "recall": 0.26077097505668934,
+          "f1": 0.40636042402826855
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 8,
+            "observed": 1,
+            "matched": 1,
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222
+          },
+          "insertion": {
+            "reference": 11,
+            "observed": 2,
+            "matched": 2,
+            "precision": 1.0,
+            "recall": 0.18181818181818182,
+            "f1": 0.3076923076923077
+          },
+          "omission": {
+            "reference": 185,
+            "observed": 41,
+            "matched": 41,
+            "precision": 1.0,
+            "recall": 0.22162162162162163,
+            "f1": 0.36283185840707965
+          },
+          "partial_word": {
+            "reference": 9,
+            "observed": 4,
+            "matched": 4,
+            "precision": 1.0,
+            "recall": 0.4444444444444444,
+            "f1": 0.6153846153846154
+          },
+          "repetition": {
+            "reference": 12,
+            "observed": 14,
+            "matched": 4,
+            "precision": 0.2857142857142857,
+            "recall": 0.3333333333333333,
+            "f1": 0.3076923076923077
+          },
+          "self_correction": {
+            "reference": 10,
+            "observed": 2,
+            "matched": 2,
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.3333333333333333
+          },
+          "substitution": {
+            "reference": 206,
+            "observed": 61,
+            "matched": 61,
+            "precision": 1.0,
+            "recall": 0.2961165048543689,
+            "f1": 0.45692883895131087
+          }
+        },
+        "wcpm": {
+          "mae": 6.764005102477097,
+          "bias": 6.764005102477097,
+          "mae_interval_95": [
+            6.22481153086534,
+            7.309703800382016
+          ],
+          "agreement_limits_95": [
+            3.136774136726132,
+            10.391236068228062
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 106,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 124.50000000000006,
+          "within_tolerance_of_reference": 0.22666666666666666
+        }
+      },
+      "release_gate": {
+        "status": "review",
+        "reasons": [
+          "miscue recall",
+          "upper WCPM MAE interval",
+          "aligned onsets within tolerance"
+        ]
+      }
+    },
+    {
+      "slice": {
+        "language": "mr",
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 196,
+          "observed": 198,
+          "matched": 186,
+          "precision": 0.9393939393939394,
+          "recall": 0.9489795918367347,
+          "f1": 0.9441624365482234
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 9,
+            "observed": 8,
+            "matched": 8,
+            "precision": 1.0,
+            "recall": 0.8888888888888888,
+            "f1": 0.9411764705882353
+          },
+          "insertion": {
+            "reference": 6,
+            "observed": 5,
+            "matched": 5,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "omission": {
+            "reference": 70,
+            "observed": 64,
+            "matched": 64,
+            "precision": 1.0,
+            "recall": 0.9142857142857143,
+            "f1": 0.9552238805970149
+          },
+          "partial_word": {
+            "reference": 9,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 13,
+            "observed": 25,
+            "matched": 13,
+            "precision": 0.52,
+            "recall": 1.0,
+            "f1": 0.6842105263157895
+          },
+          "self_correction": {
+            "reference": 13,
+            "observed": 12,
+            "matched": 12,
+            "precision": 1.0,
+            "recall": 0.9230769230769231,
+            "f1": 0.96
+          },
+          "substitution": {
+            "reference": 76,
+            "observed": 75,
+            "matched": 75,
+            "precision": 1.0,
+            "recall": 0.9868421052631579,
+            "f1": 0.9933774834437086
+          }
+        },
+        "wcpm": {
+          "mae": 0.158953787818297,
+          "bias": 0.158953787818297,
+          "mae_interval_95": [
+            0.04752401626556024,
+            0.28527548514431894
+          ],
+          "agreement_limits_95": [
+            -0.728376639705002,
+            1.046284215341596
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 148,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 35.00000000000014,
+          "within_tolerance_of_reference": 0.9866666666666667
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "ta",
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 206,
+          "observed": 205,
+          "matched": 197,
+          "precision": 0.9609756097560975,
+          "recall": 0.9563106796116505,
+          "f1": 0.9586374695863747
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 14,
+            "observed": 14,
+            "matched": 14,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 6,
+            "observed": 6,
+            "matched": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "omission": {
+            "reference": 76,
+            "observed": 71,
+            "matched": 71,
+            "precision": 1.0,
+            "recall": 0.9342105263157895,
+            "f1": 0.9659863945578231
+          },
+          "partial_word": {
+            "reference": 9,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 14,
+            "observed": 21,
+            "matched": 13,
+            "precision": 0.6190476190476191,
+            "recall": 0.9285714285714286,
+            "f1": 0.7428571428571429
+          },
+          "self_correction": {
+            "reference": 7,
+            "observed": 7,
+            "matched": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 80,
+            "observed": 77,
+            "matched": 77,
+            "precision": 1.0,
+            "recall": 0.9625,
+            "f1": 0.9808917197452229
+          }
+        },
+        "wcpm": {
+          "mae": 0.18772831476472765,
+          "bias": 0.18772831476472765,
+          "mae_interval_95": [
+            0.07656307852961873,
+            0.3188227123304545
+          ],
+          "agreement_limits_95": [
+            -0.6671110910206418,
+            1.0425677205500972
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 145,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 35.00000000000014,
+          "within_tolerance_of_reference": 0.9666666666666667
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "ta",
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 221,
+          "observed": 221,
+          "matched": 213,
+          "precision": 0.9638009049773756,
+          "recall": 0.9638009049773756,
+          "f1": 0.9638009049773756
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 12,
+            "observed": 12,
+            "matched": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "insertion": {
+            "reference": 11,
+            "observed": 11,
+            "matched": 11,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "omission": {
+            "reference": 86,
+            "observed": 82,
+            "matched": 82,
+            "precision": 1.0,
+            "recall": 0.9534883720930233,
+            "f1": 0.9761904761904762
+          },
+          "partial_word": {
+            "reference": 8,
+            "observed": 8,
+            "matched": 8,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "repetition": {
+            "reference": 10,
+            "observed": 18,
+            "matched": 10,
+            "precision": 0.5555555555555556,
+            "recall": 1.0,
+            "f1": 0.7142857142857143
+          },
+          "self_correction": {
+            "reference": 9,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 85,
+            "observed": 81,
+            "matched": 81,
+            "precision": 1.0,
+            "recall": 0.9529411764705882,
+            "f1": 0.9759036144578314
+          }
+        },
+        "wcpm": {
+          "mae": 0.18708372984336022,
+          "bias": 0.18708372984336022,
+          "mae_interval_95": [
+            0.06772004383054377,
+            0.29575735990960184
+          ],
+          "agreement_limits_95": [
+            -0.8005154479963178,
+            1.1746829076830383
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 147,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 32.999999999999474,
+          "within_tolerance_of_reference": 0.98
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "te",
+        "noise": "classroom"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 201,
+          "observed": 198,
+          "matched": 185,
+          "precision": 0.9343434343434344,
+          "recall": 0.9203980099502488,
+          "f1": 0.9273182957393483
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 6,
+            "observed": 5,
+            "matched": 5,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "insertion": {
+            "reference": 7,
+            "observed": 6,
+            "matched": 6,
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1": 0.9230769230769231
+          },
+          "omission": {
+            "reference": 70,
+            "observed": 66,
+            "matched": 66,
+            "precision": 1.0,
+            "recall": 0.9428571428571428,
+            "f1": 0.9705882352941176
+          },
+          "partial_word": {
+            "reference": 12,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "repetition": {
+            "reference": 14,
+            "observed": 26,
+            "matched": 13,
+            "precision": 0.5,
+            "recall": 0.9285714285714286,
+            "f1": 0.65
+          },
+          "self_correction": {
+            "reference": 11,
+            "observed": 11,
+            "matched": 11,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "substitution": {
+            "reference": 81,
+            "observed": 75,
+            "matched": 75,
+            "precision": 1.0,
+            "recall": 0.9259259259259259,
+            "f1": 0.9615384615384616
+          }
+        },
+        "wcpm": {
+          "mae": 0.2343477224248663,
+          "bias": 0.2343477224248663,
+          "mae_interval_95": [
+            0.12065190727064086,
+            0.3429293931591558
+          ],
+          "agreement_limits_95": [
+            -0.6970717439203991,
+            1.1657671887701317
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 141,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 35.99999999999959,
+          "within_tolerance_of_reference": 0.94
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    },
+    {
+      "slice": {
+        "language": "te",
+        "noise": "quiet"
+      },
+      "metrics": {
+        "clips": 50,
+        "speakers": 25,
+        "miscues": {
+          "reference": 210,
+          "observed": 202,
+          "matched": 195,
+          "precision": 0.9653465346534653,
+          "recall": 0.9285714285714286,
+          "f1": 0.9466019417475728
+        },
+        "by_miscue": {
+          "hesitation": {
+            "reference": 10,
+            "observed": 8,
+            "matched": 8,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888
+          },
+          "insertion": {
+            "reference": 11,
+            "observed": 10,
+            "matched": 10,
+            "precision": 1.0,
+            "recall": 0.9090909090909091,
+            "f1": 0.9523809523809523
+          },
+          "omission": {
+            "reference": 87,
+            "observed": 82,
+            "matched": 82,
+            "precision": 1.0,
+            "recall": 0.9425287356321839,
+            "f1": 0.9704142011834319
+          },
+          "partial_word": {
+            "reference": 7,
+            "observed": 5,
+            "matched": 5,
+            "precision": 1.0,
+            "recall": 0.7142857142857143,
+            "f1": 0.8333333333333334
+          },
+          "repetition": {
+            "reference": 12,
+            "observed": 19,
+            "matched": 12,
+            "precision": 0.631578947368421,
+            "recall": 1.0,
+            "f1": 0.7741935483870968
+          },
+          "self_correction": {
+            "reference": 10,
+            "observed": 9,
+            "matched": 9,
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315
+          },
+          "substitution": {
+            "reference": 73,
+            "observed": 69,
+            "matched": 69,
+            "precision": 1.0,
+            "recall": 0.9452054794520548,
+            "f1": 0.971830985915493
+          }
+        },
+        "wcpm": {
+          "mae": 0.2041705632610261,
+          "bias": 0.2041705632610261,
+          "mae_interval_95": [
+            0.04664878891026004,
+            0.41803632960042386
+          ],
+          "agreement_limits_95": [
+            -0.8801256231221403,
+            1.2884667496441924
+          ]
+        },
+        "alignment": {
+          "reference_onsets": 150,
+          "aligned_onsets": 148,
+          "tolerance_ms": 100.0,
+          "median_error_ms": 33.99999999999936,
+          "within_tolerance_of_reference": 0.9866666666666667
+        }
+      },
+      "release_gate": {
+        "status": "pass",
+        "reasons": []
+      }
+    }
+  ],
+  "missing_required_slices": [],
+  "release_decision": "review",
+  "source": "synthetic"
+}

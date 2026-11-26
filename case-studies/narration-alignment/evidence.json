@@ -1,0 +1,11 @@
+{
+  "scope": "English scripted narration for independent consumer-education films",
+  "audio_model": "facebook/wav2vec2-base-960h",
+  "sampling_rate_hz": 16000,
+  "scripted_words": 205,
+  "utterances": 31,
+  "words_by_part": [75, 69, 61],
+  "reported_early_whisper_timestamp_on_one_read_ms": 300,
+  "outputs": ["word_onsets", "word_offsets", "onset_method"],
+  "checks": ["one count per script word", "monotone and non-overlapping word times"]
+}

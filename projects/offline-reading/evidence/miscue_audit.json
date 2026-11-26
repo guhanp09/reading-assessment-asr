@@ -1,0 +1,136 @@
+{
+  "cases": [
+    {
+      "id": "clean",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the bright scarf beside the door.",
+      "hypothesis": "Nila left the bright scarf beside the door.",
+      "reference_events": [],
+      "asr_events": []
+    },
+    {
+      "id": "omission",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the scarf beside the door.",
+      "hypothesis": "Nila left the bright scarf beside the door.",
+      "reference_events": [
+        [
+          "omission",
+          3,
+          "bright",
+          ""
+        ]
+      ],
+      "asr_events": []
+    },
+    {
+      "id": "substitution",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the bright star beside the door.",
+      "hypothesis": "Nila left the bright scarf beside the door.",
+      "reference_events": [
+        [
+          "substitution",
+          4,
+          "scarf",
+          "star"
+        ]
+      ],
+      "asr_events": []
+    },
+    {
+      "id": "repetition",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the bright scarf scarf beside the door.",
+      "hypothesis": "Nila left the bright scarf beside the door.",
+      "reference_events": [
+        [
+          "repetition",
+          4,
+          "",
+          "scarf"
+        ]
+      ],
+      "asr_events": []
+    },
+    {
+      "id": "partial",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the bri- bright scarf beside the door.",
+      "hypothesis": "Nila left the bright scarf beside the door.",
+      "reference_events": [
+        [
+          "partial_word",
+          3,
+          "",
+          "bri-"
+        ]
+      ],
+      "asr_events": []
+    },
+    {
+      "id": "insertion",
+      "passage": "Nila left the bright scarf beside the door.",
+      "verbatim": "Nila left the very bright scarf beside the door.",
+      "hypothesis": "Nila left the very bright scarf beside the door.",
+      "reference_events": [
+        [
+          "insertion",
+          3,
+          "",
+          "very"
+        ]
+      ],
+      "asr_events": [
+        [
+          "insertion",
+          3,
+          "",
+          "very"
+        ]
+      ]
+    }
+  ],
+  "event_scores": {
+    "insertion": {
+      "reference": 1,
+      "predicted": 1,
+      "matched": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "omission": {
+      "reference": 1,
+      "predicted": 0,
+      "matched": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "partial_word": {
+      "reference": 1,
+      "predicted": 0,
+      "matched": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "repetition": {
+      "reference": 1,
+      "predicted": 0,
+      "matched": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "substitution": {
+      "reference": 1,
+      "predicted": 0,
+      "matched": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "dataset": "google/fleurs",
+  "dataset_revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "language": "hi_in",
+  "manifest_sha256": "b1d8968742182c91f8c08f813958f5e9584ef324d7136e7ad53d0fd04bfde7ba",
+  "model": "Harveenchadha/vakyansh-wav2vec2-hindi-him-4200",
+  "model_revision": "e2568c3f7868d8aa3aaabcf28fa100d10d54c170",
+  "seed": 19,
+  "device": "mps",
+  "epochs": 6,
+  "learning_rate": 0.0003,
+  "batch_size": 4,
+  "trainable_parameters": 51523,
+  "training_clips": 50,
+  "training_hours": 0.155,
+  "last_epoch_weight_delta_l2": 3.309967041015625,
+  "selected_epoch": 1,
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 90,
+        "character_edits": 130,
+        "wer": 0.18404907975460122,
+        "cer": 0.06545820745216516
+      }
+    },
+    {
+      "epoch": 1,
+      "training_ctc_loss": 35.305924606323245,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 83,
+        "character_edits": 120,
+        "wer": 0.16973415132924335,
+        "cer": 0.06042296072507553
+      }
+    },
+    {
+      "epoch": 2,
+      "training_ctc_loss": 31.292284622192383,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 96,
+        "character_edits": 128,
+        "wer": 0.19631901840490798,
+        "cer": 0.06445115810674723
+      }
+    },
+    {
+      "epoch": 3,
+      "training_ctc_loss": 27.408997039794922,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 118,
+        "character_edits": 142,
+        "wer": 0.24130879345603273,
+        "cer": 0.07150050352467271
+      }
+    },
+    {
+      "epoch": 4,
+      "training_ctc_loss": 23.580077438354493,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 151,
+        "character_edits": 182,
+        "wer": 0.30879345603271985,
+        "cer": 0.09164149043303121
+      }
+    },
+    {
+      "epoch": 5,
+      "training_ctc_loss": 19.78296031951904,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 187,
+        "character_edits": 230,
+        "wer": 0.3824130879345603,
+        "cer": 0.11581067472306143
+      }
+    },
+    {
+      "epoch": 6,
+      "training_ctc_loss": 16.408085060119628,
+      "validation": {
+        "clips": 20,
+        "reference_words": 489,
+        "reference_characters": 1986,
+        "word_edits": 272,
+        "character_edits": 319,
+        "wer": 0.556237218813906,
+        "cer": 0.16062437059415913
+      }
+    }
+  ],
+  "baseline": {
+    "test": {
+      "clips": 32,
+      "reference_words": 780,
+      "reference_characters": 3158,
+      "word_edits": 155,
+      "character_edits": 232,
+      "wer": 0.1987179487179487,
+      "cer": 0.07346421785940468
+    },
+    "slices": {
+      "duration:10s_or_more": {
+        "clips": 18,
+        "reference_words": 528,
+        "reference_characters": 2171,
+        "word_edits": 109,
+        "character_edits": 139,
+        "wer": 0.20643939393939395,
+        "cer": 0.06402579456471671
+      },
+      "duration:under_10s": {
+        "clips": 14,
+        "reference_words": 252,
+        "reference_characters": 987,
+        "word_edits": 46,
+        "character_edits": 93,
+        "wer": 0.18253968253968253,
+        "cer": 0.09422492401215805
+      },
+      "recorded_gender:FEMALE": {
+        "clips": 14,
+        "reference_words": 328,
+        "reference_characters": 1328,
+        "word_edits": 74,
+        "character_edits": 96,
+        "wer": 0.22560975609756098,
+        "cer": 0.07228915662650602
+      },
+      "recorded_gender:MALE": {
+        "clips": 18,
+        "reference_words": 452,
+        "reference_characters": 1830,
+        "word_edits": 81,
+        "character_edits": 136,
+        "wer": 0.17920353982300885,
+        "cer": 0.07431693989071038
+      }
+    }
+  },
+  "selected": {
+    "test": {
+      "clips": 32,
+      "reference_words": 780,
+      "reference_characters": 3158,
+      "word_edits": 143,
+      "character_edits": 224,
+      "wer": 0.18333333333333332,
+      "cer": 0.07093096896770108
+    },
+    "slices": {
+      "duration:10s_or_more": {
+        "clips": 18,
+        "reference_words": 528,
+        "reference_characters": 2171,
+        "word_edits": 98,
+        "character_edits": 133,
+        "wer": 0.1856060606060606,
+        "cer": 0.06126209120221096
+      },
+      "duration:under_10s": {
+        "clips": 14,
+        "reference_words": 252,
+        "reference_characters": 987,
+        "word_edits": 45,
+        "character_edits": 91,
+        "wer": 0.17857142857142858,
+        "cer": 0.09219858156028368
+      },
+      "recorded_gender:FEMALE": {
+        "clips": 14,
+        "reference_words": 328,
+        "reference_characters": 1328,
+        "word_edits": 67,
+        "character_edits": 95,
+        "wer": 0.20426829268292682,
+        "cer": 0.07153614457831325
+      },
+      "recorded_gender:MALE": {
+        "clips": 18,
+        "reference_words": 452,
+        "reference_characters": 1830,
+        "word_edits": 76,
+        "character_edits": 129,
+        "wer": 0.168141592920354,
+        "cer": 0.07049180327868852
+      }
+    }
+  },
+  "skipped_training_clips": 14
+}

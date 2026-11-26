@@ -1,0 +1,51 @@
+{
+  "dataset": "PrathamOrgAI/ReadNet",
+  "revision": "9d0a3693dd3f3b5f4fa0ea353f43f1c3d603194f",
+  "license": "CC BY-NC 4.0",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "model_revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+  "runtime": "Apple MLX",
+  "results": {
+    "overall": {
+      "clips": 48,
+      "audio_seconds": 691.8,
+      "words": 1184,
+      "word_edits": 693,
+      "characters": 4448,
+      "character_edits": 1703,
+      "wer": 0.5853040540540541,
+      "cer": 0.3828687050359712,
+      "empty_outputs": 0,
+      "median_decode_seconds": 1.2508783954908722,
+      "realtime_factor": 0.09354400296040455
+    },
+    "languages": {
+      "hi": {
+        "clips": 24,
+        "audio_seconds": 358.96,
+        "words": 704,
+        "word_edits": 293,
+        "characters": 2366,
+        "character_edits": 733,
+        "wer": 0.4161931818181818,
+        "cer": 0.30980557903634826,
+        "empty_outputs": 0,
+        "median_decode_seconds": 1.273312083503697,
+        "realtime_factor": 0.0971928642215729
+      },
+      "mr": {
+        "clips": 24,
+        "audio_seconds": 332.84,
+        "words": 480,
+        "word_edits": 400,
+        "characters": 2082,
+        "character_edits": 970,
+        "wer": 0.8333333333333334,
+        "cer": 0.4658981748318924,
+        "empty_outputs": 0,
+        "median_decode_seconds": 1.163524645504367,
+        "realtime_factor": 0.08960879313493589
+      }
+    }
+  }
+}
