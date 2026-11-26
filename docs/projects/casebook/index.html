@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ask the same narrow system for versioned evidence, an answer outside its corpus or a document from before its release. Each choice opens a saved investigation.">
+    <meta name="theme-color" content="#f2f7f4">
+    <title>Casebook | Guhan Purushothaman</title>
+    <link rel="stylesheet" href="../../demo.css">
+    <link rel="stylesheet" href="../../project-preview.css">
+    <script src="../../project-preview.js" defer></script>
+  </head>
+  <body data-project="casebook">
+    <a class="skip-link" href="#experiment">Skip to the experiment</a>
+    <header class="masthead wrap">
+      <a class="owner" href="https://github.com/guhanp09">Guhan Purushothaman</a>
+      <nav aria-label="Project navigation">
+        <a href="../../">Portfolio demo</a>
+        <a href="https://github.com/guhanp09/casebook">Project on GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap project-main">
+      <section class="project-hero" aria-labelledby="project-title">
+        <p class="subject">Casebook</p>
+        <h1 id="project-title">When should a support assistant stop answering?</h1>
+        <p class="intro">Ask the same narrow system for versioned evidence, an answer outside its corpus or a document from before its release. Each choice opens a saved investigation.</p>
+        <dl class="proof-grid">
+            <div><dt>Indexed evidence chunks</dt><dd>1,365</dd></div>
+            <div><dt>Authored evaluation questions</dt><dd>78</dd></div>
+            <div><dt>Versioned HTTPX documentation snapshots</dt><dd>2</dd></div>
+        </dl>
+      </section>
+      <section class="panel experiment" id="experiment" aria-labelledby="experiment-title">
+        <div class="section-intro">
+          <h2 id="experiment-title">Choose a saved investigation</h2>
+          <p>Compare a supported TLS question with a request outside the corpus or before the version’s release.</p>
+        </div>
+        <div class="choices project-choices" id="project-choices" role="group" aria-labelledby="experiment-title"></div>
+        <div id="project-output" class="project-output" role="status" aria-atomic="true"></div>
+        <noscript><p class="notice">Explore the saved outputs using the evidence links below.</p></noscript>
+        <div class="project-links">
+          <a href="https://github.com/guhanp09/casebook/blob/81c1f32/reports/investigation_examples.json">Open the original structured traces&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/guhanp09/casebook/blob/main/reports/analysis.md">Inspect retrieval results and evaluation scope&nbsp;<span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <p>Portfolio work sample by Guhan Purushothaman. The project documentation describes the data and experiment scope.</p>
+      <a href="https://github.com/guhanp09/casebook">Read the full project guide <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script type="application/json" id="project-data">{"source":"https://github.com/guhanp09/casebook/blob/81c1f32/reports/investigation_examples.json","cases":[{"id":"versioned","label":"Versioned TLS question","query":"How do I configure a custom SSL certificate authority bundle for TLS verification?","version":"0.28.1","as_of":null,"outcome":"Evidence found","note":"The saved response links to the SSL guide at the requested version and a related issue. The evidence supports a source-linked brief.","evidence":[{"label":"HTTPX 0.28.1 SSL guide","url":"https://github.com/encode/httpx/blob/0.28.1/docs/advanced/ssl.md"},{"label":"Related certificate verification issue","url":"https://github.com/encode/httpx/issues/3503"}]},{"id":"out-of-domain","label":"Outside the corpus","query":"How do I repair a cracked concrete foundation?","version":"0.28.1","as_of":null,"outcome":"Insufficient evidence","note":"The evidence list is empty. The fallback still asks for an HTTPX traceback. The abstention is useful, and the fallback wording should state the supported domain more clearly.","evidence":[]},{"id":"before-release","label":"Before the release date","query":"How can I configure SSL certificate verification?","version":"0.28.1","as_of":"2024-12-01","outcome":"Insufficient evidence","note":"The query fits HTTPX. The date filter leaves zero eligible sources for the requested version before its release.","evidence":[]}]}</script>
+  </body>
+</html>

@@ -6,11 +6,13 @@
 
 Three AI-assisted work samples by Guhan Purushothaman cover Hindi model adaptation, Hindi and Marathi child-speech recognition, and release checks for reading assessment.
 
-| Project | Question | Verified result |
+## Project previews
+
+| Project | Try it | Verified result |
 | --- | --- | --- |
-| [Hindi ASR adaptation](projects/hindi-asr/) | Can a small Hindi dataset improve a pretrained speech model? | Held-out wav2vec2 WER **19.87% → 18.33%**. A separate Whisper decoder adaptation remained too error-prone for assessment. |
-| [Child-speech ASR and offline delivery](projects/offline-reading/) | What happens when a recognizer encounters child speech and the client loses its connection? | Benchmarked **48 ReadNet recordings** across Hindi and Marathi. A synthetic upload used **90% fewer bytes** than 16 kHz mono PCM and survived reconnect and replay. |
-| [Reading-score reliability](projects/reading-reliability/) | Can an aggregate pass hide a weak population slice? | A **500-clip simulation** passed overall. The noisy Marathi slice had **26.1% miscue recall** and triggered review. |
+| [Hindi ASR adaptation](projects/hindi-asr/) | [Compare checkpoints](https://guhanp09.github.io/reading-assessment-asr/projects/hindi-asr/) | Held-out wav2vec2 WER **19.87% → 18.33%**. The development curve explains the checkpoint choice. |
+| [Child-speech ASR and offline delivery](projects/offline-reading/) | [Replay a dropped connection](https://guhanp09.github.io/reading-assessment-asr/projects/offline-reading/) | Benchmarked **48 Hindi and Marathi ReadNet clips**. The synthetic upload was **90% smaller** than PCM and survived reconnect and replay. |
+| [Reading-score reliability](projects/reading-reliability/) | [Compare release decisions](https://guhanp09.github.io/reading-assessment-asr/projects/reading-reliability/) | The **500-clip simulation** passed overall. The noisy Marathi slice had **26.1% miscue recall** and triggered review. |
 
 ## Start here
 
@@ -19,6 +21,7 @@ git clone https://github.com/guhanp09/reading-assessment-asr.git
 cd reading-assessment-asr
 python3 tools/verify.py
 python3 tools/build_demo_data.py --check
+python3 tools/build_project_previews.py --check
 python3 projects/reading-reliability/audit.py --demo --output .work/reliability
 ```
 
@@ -42,8 +45,8 @@ tools/verify.py         Dependency-free verification of the published examples
 
 ## Related production work
 
-- [Narration alignment](case-studies/narration-alignment/) uses waveform checks and wav2vec2 CTC to align 205 scripted words across 31 utterances in an independent film pipeline.
-- [Offline ASR and caption QA](case-studies/caption-quality/) follows five English narration takes through local transcription, timing review and verified caption delivery.
-- [Casebook](https://github.com/guhanp09/casebook) is a separate Python/FastAPI NLP project with a 78-question retrieval benchmark and traceable source evidence.
+- **Narration alignment** uses waveform checks and wav2vec2 CTC to align 205 scripted words across 31 utterances. [Step through the CTC path](https://guhanp09.github.io/reading-assessment-asr/projects/narration-alignment/) · [Project guide](case-studies/narration-alignment/)
+- **Offline ASR and caption QA** follows five English narration takes through local transcription, timing review and verified caption delivery. [Try frame-midpoint timing](https://guhanp09.github.io/reading-assessment-asr/projects/caption-quality/) · [Project guide](case-studies/caption-quality/)
+- **Casebook** is an applied NLP project with a 78-question retrieval benchmark and traceable source evidence. [Test the evidence gate](https://guhanp09.github.io/reading-assessment-asr/projects/casebook/) · [Casebook source](https://github.com/guhanp09/casebook)
 
 The Hindi adaptation uses public FLEURS speech. The child-speech benchmark uses a small research subset of PraDigi’s ReadNet release. Controlled reading examples, the upload test and the reliability fixture are synthetic. The published files include source code, summary metrics and synthetic records. See [data sources and scope](docs/data-sources.md).

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Replay a connection loss, reconnect and restart from the recorded offline test. The same project measured recognition errors on Hindi and Marathi child speech.">
+    <meta name="theme-color" content="#f2f7f4">
+    <title>Child-Speech ASR and Offline Delivery | Guhan Purushothaman</title>
+    <link rel="stylesheet" href="../../demo.css">
+    <link rel="stylesheet" href="../../project-preview.css">
+    <script src="../../project-preview.js" defer></script>
+  </head>
+  <body data-project="offline-reading">
+    <a class="skip-link" href="#experiment">Skip to the experiment</a>
+    <header class="masthead wrap">
+      <a class="owner" href="https://github.com/guhanp09">Guhan Purushothaman</a>
+      <nav aria-label="Project navigation">
+        <a href="../../">Portfolio demo</a>
+        <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading">Project on GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap project-main">
+      <section class="project-hero" aria-labelledby="project-title">
+        <p class="subject">Child-Speech ASR and Offline Delivery</p>
+        <h1 id="project-title">One recording. One saved result.</h1>
+        <p class="intro">Replay a connection loss, reconnect and restart from the recorded offline test. The same project measured recognition errors on Hindi and Marathi child speech.</p>
+        <dl class="proof-grid">
+            <div><dt>Smaller synthetic request than mono PCM</dt><dd>90%</dd></div>
+            <div><dt>Public ReadNet child-speech clips</dt><dd>48</dd></div>
+            <div><dt>Hindi / Marathi WER with large-v3-turbo</dt><dd>41.6% / 83.3%</dd></div>
+        </dl>
+      </section>
+      <section class="panel experiment" id="experiment" aria-labelledby="experiment-title">
+        <div class="section-intro">
+          <h2 id="experiment-title">Replay the delivery test</h2>
+          <p>Try all three states. The recording and its exact payload stay the same across retries.</p>
+        </div>
+        <div class="choices project-choices" id="project-choices" role="group" aria-labelledby="experiment-title"></div>
+        <div id="project-output" class="project-output" role="status" aria-atomic="true"></div>
+        <noscript><p class="notice">Explore the saved outputs using the evidence links below.</p></noscript>
+        <div class="project-links">
+          <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/projects/offline-reading/verify_queue.py">Open the end-to-end queue test&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading#results">Check ReadNet results and limitations&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="../../#miscues">Try the miscue comparison&nbsp;<span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <p>Portfolio work sample by Guhan Purushothaman. The project documentation describes the data and experiment scope.</p>
+      <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading">Read the full project guide <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script type="application/json" id="project-data">{"pcm_bytes":77184,"upload_bytes":7823,"upload_saving_fraction":0.8986447968490879,"offline_flush":{"sent":0,"pending":1},"reconnected_flush":{"sent":1,"pending":0},"replay_after_server_restart_cached":true,"result_rows":1}</script>
+  </body>
+</html>

@@ -2,7 +2,7 @@
 
 **Held-out WER improved from 19.87% to 18.33% after fine-tuning a wav2vec2 CTC head.** A separate Whisper experiment demonstrates encoder-decoder adaptation, including an error analysis that would stop a deployment.
 
-[See why epoch 1 was selected](#why-epoch-1) · [Inspect the exact CTC run](evidence/ctc.json) · [Compare the model runs in the browser](https://guhanp09.github.io/reading-assessment-asr/#models)
+[Compare checkpoints interactively](https://guhanp09.github.io/reading-assessment-asr/projects/hindi-asr/) · [Why epoch 1 was selected](#why-epoch-1) · [Inspect the exact CTC run](evidence/ctc.json)
 
 | Run | Updated weights | Actual training data | Held-out WER | Held-out CER |
 | --- | --- | ---: | ---: | ---: |

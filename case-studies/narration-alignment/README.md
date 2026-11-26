@@ -2,7 +2,7 @@
 
 **205 words across 31 utterances.** A Python/PyTorch and FFmpeg workflow turned a scripted read into the word-level timestamps used for captions, animation and audio cues. On one read, Whisper timestamps were up to 300 ms early. A pretrained CTC model plus waveform checks gave the edit a more appropriate timing reference.
 
-[Inspect the production receipt](evidence.json) · [Run the CTC fixture](#verify-the-timing-approach) · [See an omission in the reading demo](https://guhanp09.github.io/reading-assessment-asr/#miscues)
+[Step through the CTC path](https://guhanp09.github.io/reading-assessment-asr/projects/narration-alignment/) · [Inspect the production receipt](evidence.json) · [Run the CTC fixture](#verify-the-timing-approach)
 
 ## Pipeline
 

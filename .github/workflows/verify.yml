@@ -17,3 +17,5 @@ jobs:
         run: python3 tools/verify.py
       - name: Reconcile the browser demo with the committed reports
         run: python3 tools/build_demo_data.py --check
+      - name: Reconcile individual project previews with their source evidence
+        run: python3 tools/build_project_previews.py --check

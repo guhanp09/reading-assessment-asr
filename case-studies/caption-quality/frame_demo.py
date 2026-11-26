@@ -3,18 +3,23 @@
 import json
 
 
-def main():
+def fixture():
     fps = 30
     onsets = (0.172, 0.319, 0.554, 1.002, 2.786)
-    errors_ms = []
+    observations = []
     for onset in onsets:
         frame = max(0, round(onset * fps - 0.5))
         midpoint = (frame + 0.5) / fps
-        errors_ms.append(1000 * abs(midpoint - onset))
+        observations.append({"onset_ms": 1000 * onset, "frame": frame,
+                             "midpoint_ms": 1000 * midpoint, "deviation_ms": 1000 * (midpoint - onset)})
     limit_ms = 500 / fps
-    assert max(errors_ms) <= limit_ms
-    print(json.dumps({"fps": fps, "fixture_words": len(onsets),
-                      "max_error_ms": round(max(errors_ms), 3), "half_frame_ms": round(limit_ms, 3)}, indent=2))
+    maximum = max(abs(item["deviation_ms"]) for item in observations)
+    assert maximum <= limit_ms
+    return {"fps": fps, "half_frame_ms": limit_ms, "max_error_ms": maximum, "observations": observations}
+
+
+def main():
+    print(json.dumps(fixture(), indent=2))
 
 
 if __name__ == "__main__":

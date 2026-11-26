@@ -2,7 +2,7 @@
 
 **Five English narration takes, 22.6 source minutes, 2,794 published display words.** Local ASR and a release check tied caption timing to an independent documentary’s locked narration.
 
-[Inspect the release receipt](evidence.json) · [Run the frame-timing fixture](#read-the-delivery-evidence) · [Explore word-onset checks for reading](https://guhanp09.github.io/reading-assessment-asr/#reliability)
+[Try frame-midpoint timing](https://guhanp09.github.io/reading-assessment-asr/projects/caption-quality/) · [Inspect the release receipt](evidence.json) · [Run the frame-timing fixture](#read-the-delivery-evidence)
 
 | Stage | Implementation |
 | --- | --- |

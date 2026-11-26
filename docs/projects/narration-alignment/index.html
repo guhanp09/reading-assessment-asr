@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Step through a five-frame CTC fixture, then inspect the production receipt for the word map that drove captions and animation.">
+    <meta name="theme-color" content="#f2f7f4">
+    <title>Narration Alignment | Guhan Purushothaman</title>
+    <link rel="stylesheet" href="../../demo.css">
+    <link rel="stylesheet" href="../../project-preview.css">
+    <script src="../../project-preview.js" defer></script>
+  </head>
+  <body data-project="narration-alignment">
+    <a class="skip-link" href="#experiment">Skip to the experiment</a>
+    <header class="masthead wrap">
+      <a class="owner" href="https://github.com/guhanp09">Guhan Purushothaman</a>
+      <nav aria-label="Project navigation">
+        <a href="../../">Portfolio demo</a>
+        <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/case-studies/narration-alignment">Project on GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap project-main">
+      <section class="project-hero" aria-labelledby="project-title">
+        <p class="subject">Narration Alignment</p>
+        <h1 id="project-title">A blank lets CTC keep both Ls.</h1>
+        <p class="intro">Step through a five-frame CTC fixture, then inspect the production receipt for the word map that drove captions and animation.</p>
+        <dl class="proof-grid">
+            <div><dt>Scripted production words</dt><dd>205</dd></div>
+            <div><dt>Aligned utterances</dt><dd>31</dd></div>
+            <div><dt>Whisper timestamps early on one read, up to</dt><dd>300 ms</dd></div>
+        </dl>
+      </section>
+      <section class="panel experiment" id="experiment" aria-labelledby="experiment-title">
+        <div class="section-intro">
+          <h2 id="experiment-title">Step through the alignment path</h2>
+          <p>Select a frame to reveal the collapsed path so far. This fixture uses known target text and frame probabilities.</p>
+        </div>
+        <div class="choices project-choices" id="project-choices" role="group" aria-labelledby="experiment-title"></div>
+        <div id="project-output" class="project-output" role="status" aria-atomic="true"></div>
+        <noscript><p class="notice">Explore the saved outputs using the evidence links below.</p></noscript>
+        <div class="project-links">
+          <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/case-studies/narration-alignment/evidence.json">Inspect the production alignment receipt&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/case-studies/narration-alignment/ctc_demo.py">Run the Viterbi fixture&nbsp;<span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <p>Portfolio work sample by Guhan Purushothaman. The project documentation describes the data and experiment scope.</p>
+      <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/case-studies/narration-alignment">Read the full project guide <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script type="application/json" id="project-data">{"target":["L","L"],"frame_path":["_","L","_","L","_"],"blank":"_","probabilities":[{"_":0.85,"L":0.15},{"_":0.08999999999999997,"L":0.91},{"_":0.9299999999999999,"L":0.07},{"_":0.10999999999999999,"L":0.89},{"_":0.88,"L":0.12}]}</script>
+  </body>
+</html>

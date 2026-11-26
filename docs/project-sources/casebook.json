@@ -1,0 +1,38 @@
+{
+  "source": "https://github.com/guhanp09/casebook/blob/81c1f32/reports/investigation_examples.json",
+  "cases": [
+    {
+      "id": "versioned",
+      "label": "Versioned TLS question",
+      "query": "How do I configure a custom SSL certificate authority bundle for TLS verification?",
+      "version": "0.28.1",
+      "as_of": null,
+      "outcome": "Evidence found",
+      "note": "The saved response links to the SSL guide at the requested version and a related issue. The evidence supports a source-linked brief.",
+      "evidence": [
+        {"label": "HTTPX 0.28.1 SSL guide", "url": "https://github.com/encode/httpx/blob/0.28.1/docs/advanced/ssl.md"},
+        {"label": "Related certificate verification issue", "url": "https://github.com/encode/httpx/issues/3503"}
+      ]
+    },
+    {
+      "id": "out-of-domain",
+      "label": "Outside the corpus",
+      "query": "How do I repair a cracked concrete foundation?",
+      "version": "0.28.1",
+      "as_of": null,
+      "outcome": "Insufficient evidence",
+      "note": "The evidence list is empty. The fallback still asks for an HTTPX traceback. The abstention is useful, and the fallback wording should state the supported domain more clearly.",
+      "evidence": []
+    },
+    {
+      "id": "before-release",
+      "label": "Before the release date",
+      "query": "How can I configure SSL certificate verification?",
+      "version": "0.28.1",
+      "as_of": "2024-12-01",
+      "outcome": "Insufficient evidence",
+      "note": "The query fits HTTPX. The date filter leaves zero eligible sources for the requested version before its release.",
+      "evidence": []
+    }
+  ]
+}

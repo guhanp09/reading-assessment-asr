@@ -35,12 +35,16 @@ def viterbi(probabilities, labels, blank="_"):
     return path[::-1]
 
 
-def main():
+def fixture():
     target = ["L", "L"]
     frames = [{"_": 1 - prob, "L": prob} for prob in (0.15, 0.91, 0.07, 0.89, 0.12)]
     path = viterbi(frames, target)
     assert path == ["_", "L", "_", "L", "_"]
-    print(json.dumps({"target": target, "frame_path": path, "blank": "_"}, indent=2))
+    return {"target": target, "frame_path": path, "blank": "_", "probabilities": frames}
+
+
+def main():
+    print(json.dumps(fixture(), indent=2))
 
 
 if __name__ == "__main__":

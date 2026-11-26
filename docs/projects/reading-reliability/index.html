@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A 500-clip simulation exercises a release policy for reading errors, word timing and words correct per minute. Compare quiet and classroom recordings within Marathi.">
+    <meta name="theme-color" content="#f2f7f4">
+    <title>Reading-Score Reliability | Guhan Purushothaman</title>
+    <link rel="stylesheet" href="../../demo.css">
+    <link rel="stylesheet" href="../../project-preview.css">
+    <script src="../../project-preview.js" defer></script>
+  </head>
+  <body data-project="reading-reliability">
+    <a class="skip-link" href="#experiment">Skip to the experiment</a>
+    <header class="masthead wrap">
+      <a class="owner" href="https://github.com/guhanp09">Guhan Purushothaman</a>
+      <nav aria-label="Project navigation">
+        <a href="../../">Portfolio demo</a>
+        <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/reading-reliability">Project on GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap project-main">
+      <section class="project-hero" aria-labelledby="project-title">
+        <p class="subject">Reading-Score Reliability</p>
+        <h1 id="project-title">Would you release a scorer that passes overall?</h1>
+        <p class="intro">A 500-clip simulation exercises a release policy for reading errors, word timing and words correct per minute. Compare quiet and classroom recordings within Marathi.</p>
+        <dl class="proof-grid">
+            <div><dt>Simulated clip records</dt><dd>500</dd></div>
+            <div><dt>Speaker clusters used for uncertainty</dt><dd>125</dd></div>
+            <div><dt>Marathi classroom miscue recall</dt><dd>26.1%</dd></div>
+        </dl>
+      </section>
+      <section class="panel experiment" id="experiment" aria-labelledby="experiment-title">
+        <div class="section-intro">
+          <h2 id="experiment-title">Compare the release decision by slice</h2>
+          <p>Open the Marathi classroom slice. Each metric is compared with its predeclared threshold.</p>
+        </div>
+        <div class="choices project-choices" id="project-choices" role="group" aria-labelledby="experiment-title"></div>
+        <div id="project-output" class="project-output" role="status" aria-atomic="true"></div>
+        <noscript><p class="notice">Explore the saved outputs using the evidence links below.</p></noscript>
+        <div class="project-links">
+          <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/projects/reading-reliability/evidence/report.md">Read the complete audit and confidence intervals&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/projects/reading-reliability/audit.py">Inspect scoring and release policy&nbsp;<span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <p>Portfolio work sample by Guhan Purushothaman. The project documentation describes the data and experiment scope.</p>
+      <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/reading-reliability">Read the full project guide <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script type="application/json" id="project-data">{"slices":[{"id":"overall","label":"All clips","clips":500,"speakers":125,"mae":0.8642689888217284,"mae_interval":[0.6514006765609205,1.100609990269908],"recall":0.8068783068783069,"reference_events":2268,"matched_events":1830,"onsets_within":0.8973333333333333,"gate":{"status":"pass","reasons":[]}},{"id":"quiet","label":"Marathi · quiet","clips":50,"speakers":25,"mae":0.158953787818297,"mae_interval":[0.04752401626556024,0.28527548514431894],"recall":0.9489795918367347,"reference_events":196,"matched_events":186,"onsets_within":0.9866666666666667,"gate":{"status":"pass","reasons":[]}},{"id":"classroom","label":"Marathi · classroom","clips":50,"speakers":25,"mae":6.764005102477097,"mae_interval":[6.22481153086534,7.309703800382016],"recall":0.26077097505668934,"reference_events":441,"matched_events":115,"onsets_within":0.22666666666666666,"gate":{"status":"review","reasons":["miscue recall","upper WCPM MAE interval","aligned onsets within tolerance"]}}],"decision":"review","policy":{"min_speakers":20,"min_miscues":30,"min_recall":0.75,"max_wcpm_mae_upper":4.0,"onset_tolerance_seconds":0.1,"min_onsets_within_tolerance":0.8,"bootstrap_samples":400,"seed":26,"required_language_noise":[["hi","classroom"],["hi","quiet"],["mr","classroom"],["mr","quiet"],["ta","classroom"],["ta","quiet"],["te","classroom"],["te","quiet"],["en","classroom"],["en","quiet"]]}}</script>
+  </body>
+</html>
