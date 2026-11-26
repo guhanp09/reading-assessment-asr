@@ -2,6 +2,8 @@
 
 **Five English narration takes, 22.6 source minutes, 2,794 published display words.** Local ASR and a release check tied caption timing to an independent documentary’s locked narration.
 
+[Inspect the release receipt](evidence.json) · [Run the frame-timing fixture](#read-the-delivery-evidence) · [Explore word-onset checks for reading](https://guhanp09.github.io/reading-assessment-asr/#reliability)
+
 | Stage | Implementation |
 | --- | --- |
 | Transcribe | Decode with faster-whisper `small.en` on a CPU using int8, voice activity filtering, beam size 5 and word timestamps. |
@@ -12,6 +14,13 @@
 ## Read the delivery evidence
 
 The [aggregate receipt](evidence.json) records the delivered duration, counts and caption checks. The maximum **15.33 ms** deviation is between a rendered highlight onset and the locked timeline at 30 fps. That is a render timing measure. Acoustic accuracy would require independently hand-timed words.
+
+| Release check | Result |
+| --- | ---: |
+| Verified display words | 2,794 |
+| Missed or overlapping highlights | 0 |
+| Render onset deviation relative to the locked timeline | 15.33 ms max |
+| Audio packet hash across caption revisions | Identical |
 
 Run the small frame-sampling fixture for a self-contained demonstration of the cadence bound.
 

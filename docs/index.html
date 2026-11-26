@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a reading miscue, compare reliability by language and noise, and inspect a store-and-forward run. ASR work samples by Guhan Purushothaman.">
+  <meta name="theme-color" content="#f2f7f4">
+  <title>Reading Assessment ASR | Guhan Purushothaman</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#demo">Skip to the demo</a>
+  <header class="masthead wrap">
+    <a class="owner" href="https://github.com/guhanp09">Guhan Purushothaman</a>
+    <nav aria-label="Portfolio navigation">
+      <a href="#reliability">Reliability</a>
+      <a href="#delivery">Offline delivery</a>
+      <a href="https://github.com/guhanp09/reading-assessment-asr">GitHub source <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="demo">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="subject">Speech recognition for oral reading</p>
+        <h1 id="page-title">A clean transcript can hide a reading error.</h1>
+        <p class="intro">Try a skipped word. Then see what changes when you audit reading scores by language and classroom noise.</p>
+        <a class="button primary" href="#miscues">Try the reading demo <span aria-hidden="true">↓</span></a>
+      </div>
+      <a class="hero-evidence" href="#miscues" aria-label="See why cleaning up a transcript can inflate a reading score from seven to eight words correct">
+        <span class="subject">One skipped word</span>
+        <div class="score-pair" aria-hidden="true">
+          <span><strong>7<small>/8</small></strong>Verbatim</span>
+          <span class="arrow">→</span>
+          <span><strong>8<small>/8</small></strong>After cleanup</span>
+        </div>
+        <span class="evidence-caption">The recording stays the same.</span>
+      </a>
+    </section>
+
+    <section class="panel" id="miscues" aria-labelledby="miscue-heading">
+      <div class="section-intro">
+        <h2 id="miscue-heading">Would the system catch the error?</h2>
+        <p>The saved outputs come from synthetic English recordings. The cleanup toggle illustrates what happens when a decoder restores the printed passage.</p>
+      </div>
+
+      <div class="controls">
+        <div>
+          <p class="control-label" id="example-label">Reading event</p>
+          <div class="choices" role="group" aria-labelledby="example-label" id="reading-choices"></div>
+        </div>
+        <div>
+          <p class="control-label" id="view-label">Transcript view</p>
+          <div class="choices" role="group" aria-labelledby="view-label" id="mode-choices"></div>
+        </div>
+      </div>
+
+      <div class="reading-grid">
+        <div class="transcripts">
+          <div><span class="control-label">Printed passage</span><p id="passage">Nila left the bright scarf beside the door.</p></div>
+          <div><span class="control-label">Verbatim reference</span><p id="reference">Nila left the scarf beside the door.</p></div>
+          <div class="output-line"><span class="control-label" id="transcript-label">Saved ASR output</span><p id="hypothesis">Nila left the scarf beside the door.</p></div>
+        </div>
+        <div class="reading-result" role="status" aria-atomic="true">
+          <span class="control-label">Correct passage words</span>
+          <strong class="feature-number" id="reading-score">7/8</strong>
+          <span class="result-tag" id="reading-event">Omission · bright</span>
+          <p id="reading-explanation">The output retains the omission, so it remains visible to the scorer.</p>
+        </div>
+      </div>
+      <p class="evidence-link"><a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading">Inspect the miscue detector and paired prompt experiment <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+    <section class="panel" id="reliability" aria-labelledby="reliability-heading">
+      <div class="section-intro">
+        <h2 id="reliability-heading">Would you release this reading scorer?</h2>
+        <p>Audit 500 simulated clips from 125 simulated readers. The fixture deliberately makes Marathi classroom recordings harder.</p>
+      </div>
+
+      <div class="controls">
+        <div>
+          <p class="control-label" id="slice-label">Evaluation slice</p>
+          <div class="choices" role="group" aria-labelledby="slice-label" id="slice-choices"></div>
+        </div>
+        <p class="decision"><strong>Overall release decision</strong> <span id="release-decision">Hold for review</span></p>
+      </div>
+
+      <div role="status" aria-atomic="true" class="release-result">
+        <div class="slice-heading">
+          <div><strong id="slice-name">All clips</strong><span id="slice-n">500 clips · 125 speakers</span></div>
+          <span class="result-tag" id="slice-gate">Passes the slice checks</span>
+        </div>
+        <dl class="metric-grid">
+          <div><dt>Miscue recall</dt><dd id="recall">80.7%</dd><dd class="metric-caption" id="recall-detail">Minimum 75%</dd></div>
+          <div><dt>WCPM mean absolute error</dt><dd id="mae">0.86</dd><dd class="metric-caption" id="mae-detail">95% interval 0.65–1.10</dd></div>
+          <div><dt>Word onsets within 100 ms</dt><dd id="onsets">89.7%</dd><dd class="metric-caption" id="onset-detail">Minimum 80%</dd></div>
+        </dl>
+        <p id="slice-explanation">Open the Marathi classroom slice to see what the aggregate masks.</p>
+      </div>
+      <p class="evidence-link"><a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/projects/reading-reliability/evidence/report.md">Read the complete audit, sample counts and release thresholds <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+    <section class="panel" id="delivery" aria-labelledby="delivery-heading">
+      <div class="section-intro">
+        <h2 id="delivery-heading">What happens when the connection drops?</h2>
+        <p>Step through the saved store-and-forward test. The client retained a synthetic recording, then the local API returned the same result when the upload was replayed after restart.</p>
+      </div>
+      <div class="controls">
+        <div>
+          <p class="control-label" id="queue-label">Recorded test step</p>
+          <div class="choices" role="group" aria-labelledby="queue-label" id="queue-choices"></div>
+        </div>
+      </div>
+      <div class="delivery-grid" role="status" aria-atomic="true">
+        <div><span class="control-label">Upload size reduction</span><strong class="feature-number" id="upload-saving">90%</strong><p id="upload-detail">7,823 bytes vs 77,184 bytes of mono PCM</p></div>
+        <div><span class="control-label">Delivery state</span><strong class="feature-number" id="queue-state">1 pending</strong><p id="queue-detail">The recording remains queued locally when the API is unreachable.</p></div>
+      </div>
+      <p class="evidence-link"><a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading#reading-fixtures-and-reconnect-test">Open the queue implementation and end-to-end test <span aria-hidden="true">↗</span></a></p>
+    </section>
+
+    <section class="benchmarks" id="models" aria-labelledby="models-heading">
+      <h2 id="models-heading">Measured model runs</h2>
+      <div class="benchmark-grid">
+        <article>
+          <h3>Hindi CTC adaptation</h3>
+          <p><strong id="ctc-result">19.87% → 18.33%</strong> held-out word error rate.</p>
+          <p id="ctc-detail">32 Hindi FLEURS test clips.</p>
+          <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/hindi-asr">Review the training run and learning curves <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Hindi and Marathi child speech</h3>
+          <p><strong id="readnet-result">41.62% Hindi · 83.33% Marathi</strong> word error rate.</p>
+          <p id="readnet-detail">Whisper large-v3-turbo on 48 public ReadNet clips.</p>
+          <a href="https://github.com/guhanp09/reading-assessment-asr/tree/main/projects/offline-reading#results">Review the recognition and latency trade-offs&nbsp;<span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <p id="load-error" class="notice" hidden>Interactive controls are unavailable. <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/docs/walkthrough.md">Read the text walkthrough and inspect the evidence.</a></p>
+    <noscript><p class="notice">The text walkthrough includes the same examples and reports. <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/docs/walkthrough.md">Open it on GitHub.</a></p></noscript>
+  </main>
+
+  <footer class="wrap footer">
+    <p>AI-assisted portfolio work samples by Guhan Purushothaman. Demo interactions use saved runs and simulated examples.</p>
+    <a href="https://github.com/guhanp09/reading-assessment-asr/blob/main/docs/data-sources.md">Data sources and scope <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

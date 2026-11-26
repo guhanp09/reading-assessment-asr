@@ -2,6 +2,8 @@
 
 **An overall pass hid a noisy Marathi failure.** In a controlled experiment with 500 simulated clip records and 125 simulated speakers, the overall WCPM mean absolute error was **0.86**. The Marathi classroom slice had **6.76 WCPM MAE** and **26.1% miscue recall**, triggering a review. The simulator deliberately injects this failure so the release policy can be checked.
 
+[Compare the two Marathi slices in the browser](https://guhanp09.github.io/reading-assessment-asr/#reliability) · [Read the release decision](evidence/report.md) · [Reproduce the audit](#quickstart)
+
 ![Grouped WCPM error intervals. Marathi classroom readings exceed the simulated review threshold.](evidence/wcpm-slices.png)
 
 ## Quickstart

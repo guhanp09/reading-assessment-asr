@@ -2,6 +2,8 @@
 
 **Held-out WER improved from 19.87% to 18.33% after fine-tuning a wav2vec2 CTC head.** A separate Whisper experiment demonstrates encoder-decoder adaptation, including an error analysis that would stop a deployment.
 
+[See why epoch 1 was selected](#why-epoch-1) · [Inspect the exact CTC run](evidence/ctc.json) · [Compare the model runs in the browser](https://guhanp09.github.io/reading-assessment-asr/#models)
+
 | Run | Updated weights | Actual training data | Held-out WER | Held-out CER |
 | --- | --- | ---: | ---: | ---: |
 | Vakyansh wav2vec2 | 51,523 parameters in the CTC output head | 50 clips, 9.30 min | 19.87% → 18.33% | 7.35% → 7.09% |
@@ -27,6 +29,12 @@ The dataset script streams the Hindi split archives until it obtains 64 training
 ### CTC
 
 The acoustic backbone is frozen. The trainer uses CTC loss with the per-utterance input and target lengths. It excludes training examples with unknown targets or too few emission frames to align all tokens, including repeated tokens. Fourteen clips were excluded. Development CER selected epoch 1. Training loss kept falling, and development WER reached 55.62% by epoch 6. [CTC run receipt](evidence/ctc.json)
+
+#### Why epoch 1
+
+![Development WER rises after epoch 1 while training loss continues to fall.](evidence/checkpoint-selection.png)
+
+Development CER chooses the checkpoint. Held-out test WER is measured afterwards on 32 separate clips. The apparent gain is a small-sample result suitable for discussing reproducibility and overfitting.
 
 ### Whisper
 

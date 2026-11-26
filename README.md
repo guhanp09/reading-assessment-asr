@@ -1,6 +1,10 @@
 # Reading Assessment ASR
 
-Portfolio work by Guhan Purushothaman. Three AI-assisted studies cover Hindi model adaptation, Hindi and Marathi child-speech recognition, and the checks needed before trusting an automated reading score.
+**A clean transcript can turn a skipped word into a perfect reading score.** In a saved synthetic example, the reader misses one word. Restoring that word makes the score rise from **7/8 to 8/8** even though the reading did not change.
+
+[Try the browser demo](https://guhanp09.github.io/reading-assessment-asr/#miscues) · [Read the GitHub walkthrough](docs/walkthrough.md) · [Run the checks](#start-here)
+
+Three AI-assisted work samples by Guhan Purushothaman cover Hindi model adaptation, Hindi and Marathi child-speech recognition, and release checks for reading assessment.
 
 | Project | Question | Verified result |
 | --- | --- | --- |
@@ -14,10 +18,11 @@ Portfolio work by Guhan Purushothaman. Three AI-assisted studies cover Hindi mod
 git clone https://github.com/guhanp09/reading-assessment-asr.git
 cd reading-assessment-asr
 python3 tools/verify.py
+python3 tools/build_demo_data.py --check
 python3 projects/reading-reliability/audit.py --demo --output .work/reliability
 ```
 
-The quickstart uses Python 3.9 or newer and runs without model weights, external dependencies or recordings. It checks the committed run summaries and regenerates the reliability report. The individual project guides include setup and commands for the full audio experiments.
+The quickstart uses Python 3.9 or newer and runs without model weights, external dependencies or recordings. It checks the committed run summaries, verifies the data behind the browser demo and regenerates the reliability report. The individual project guides include setup and commands for the full audio experiments. [Verification runs](https://github.com/guhanp09/reading-assessment-asr/actions/workflows/verify.yml)
 
 ## What to review
 
@@ -31,7 +36,7 @@ projects/
   offline-reading/      Child-speech benchmark, miscue probe and offline queue
   reading-reliability/  Annotation records, score agreement and release checks
 case-studies/           Prior speech production work and timing evidence
-docs/                   Data sources and evaluation methodology
+docs/                   Browser demo, GitHub walkthrough and data sources
 tools/verify.py         Dependency-free verification of the published examples
 ```
 

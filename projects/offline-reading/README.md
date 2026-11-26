@@ -2,6 +2,8 @@
 
 Benchmark a recognizer on public Hindi and Marathi child speech, test whether passage context changes reading-error detection, and deliver a reading through a compressed offline upload queue.
 
+[Try a missed word](https://guhanp09.github.io/reading-assessment-asr/#miscues) · [Replay a reconnect](https://guhanp09.github.io/reading-assessment-asr/#delivery) · [Inspect the ReadNet measurements](#results)
+
 | Evidence | Result |
 | --- | --- |
 | Recognition on **48 ReadNet clips** | Whisper large-v3-turbo reached **41.62% Hindi WER** and **83.33% Marathi WER**. The observed errors call for human review before any automated field scoring. |

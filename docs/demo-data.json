@@ -1,0 +1,250 @@
+{
+  "readings": [
+    {
+      "id": "en-omission",
+      "label": "Omission",
+      "passage": "Nila left the bright scarf beside the door.",
+      "word_count": 8,
+      "reference": {
+        "text": "Nila left the scarf beside the door.",
+        "events": [
+          [
+            "omission",
+            3,
+            "bright",
+            ""
+          ]
+        ],
+        "correct": 7
+      },
+      "raw": {
+        "text": "Nila left the scarf beside the door.",
+        "events": [
+          [
+            "omission",
+            3,
+            "bright",
+            ""
+          ]
+        ],
+        "correct": 7
+      },
+      "cleaned": {
+        "text": "Nila left the bright scarf beside the door.",
+        "events": [],
+        "correct": 8
+      }
+    },
+    {
+      "id": "en-repetition",
+      "label": "Repetition",
+      "passage": "Nila left the bright scarf beside the door.",
+      "word_count": 8,
+      "reference": {
+        "text": "Nila left the bright scarf scarf beside the door.",
+        "events": [
+          [
+            "repetition",
+            4,
+            "",
+            "scarf"
+          ]
+        ],
+        "correct": 8
+      },
+      "raw": {
+        "text": "Nila left the bright scarf, scarf beside the door.",
+        "events": [
+          [
+            "repetition",
+            4,
+            "",
+            "scarf"
+          ]
+        ],
+        "correct": 8
+      },
+      "cleaned": {
+        "text": "Nila left the bright scarf beside the door.",
+        "events": [],
+        "correct": 8
+      }
+    },
+    {
+      "id": "en-substitution",
+      "label": "Substitution",
+      "passage": "Nila left the bright scarf beside the door.",
+      "word_count": 8,
+      "reference": {
+        "text": "Nila left the bright star beside the door.",
+        "events": [
+          [
+            "substitution",
+            4,
+            "scarf",
+            "star"
+          ]
+        ],
+        "correct": 7
+      },
+      "raw": {
+        "text": "Nila left the bright star beside the door.",
+        "events": [
+          [
+            "substitution",
+            4,
+            "scarf",
+            "star"
+          ]
+        ],
+        "correct": 7
+      },
+      "cleaned": {
+        "text": "Nila left the bright scarf beside the door.",
+        "events": [],
+        "correct": 8
+      }
+    }
+  ],
+  "reliability": {
+    "slices": [
+      {
+        "id": "overall",
+        "label": "All clips",
+        "clips": 500,
+        "speakers": 125,
+        "mae": 0.8642689888217284,
+        "mae_interval": [
+          0.6514006765609205,
+          1.100609990269908
+        ],
+        "recall": 0.8068783068783069,
+        "reference_events": 2268,
+        "matched_events": 1830,
+        "onsets_within": 0.8973333333333333,
+        "gate": {
+          "status": "pass",
+          "reasons": []
+        }
+      },
+      {
+        "id": "quiet",
+        "label": "Marathi · quiet",
+        "clips": 50,
+        "speakers": 25,
+        "mae": 0.158953787818297,
+        "mae_interval": [
+          0.04752401626556024,
+          0.28527548514431894
+        ],
+        "recall": 0.9489795918367347,
+        "reference_events": 196,
+        "matched_events": 186,
+        "onsets_within": 0.9866666666666667,
+        "gate": {
+          "status": "pass",
+          "reasons": []
+        }
+      },
+      {
+        "id": "classroom",
+        "label": "Marathi · classroom",
+        "clips": 50,
+        "speakers": 25,
+        "mae": 6.764005102477097,
+        "mae_interval": [
+          6.22481153086534,
+          7.309703800382016
+        ],
+        "recall": 0.26077097505668934,
+        "reference_events": 441,
+        "matched_events": 115,
+        "onsets_within": 0.22666666666666666,
+        "gate": {
+          "status": "review",
+          "reasons": [
+            "miscue recall",
+            "upper WCPM MAE interval",
+            "aligned onsets within tolerance"
+          ]
+        }
+      }
+    ],
+    "decision": "review",
+    "policy": {
+      "min_speakers": 20,
+      "min_miscues": 30,
+      "min_recall": 0.75,
+      "max_wcpm_mae_upper": 4.0,
+      "onset_tolerance_seconds": 0.1,
+      "min_onsets_within_tolerance": 0.8,
+      "bootstrap_samples": 400,
+      "seed": 26,
+      "required_language_noise": [
+        [
+          "hi",
+          "classroom"
+        ],
+        [
+          "hi",
+          "quiet"
+        ],
+        [
+          "mr",
+          "classroom"
+        ],
+        [
+          "mr",
+          "quiet"
+        ],
+        [
+          "ta",
+          "classroom"
+        ],
+        [
+          "ta",
+          "quiet"
+        ],
+        [
+          "te",
+          "classroom"
+        ],
+        [
+          "te",
+          "quiet"
+        ],
+        [
+          "en",
+          "classroom"
+        ],
+        [
+          "en",
+          "quiet"
+        ]
+      ]
+    }
+  },
+  "delivery": {
+    "pcm_bytes": 77184,
+    "upload_bytes": 7823,
+    "upload_saving_fraction": 0.8986447968490879,
+    "offline_flush": {
+      "sent": 0,
+      "pending": 1
+    },
+    "reconnected_flush": {
+      "sent": 1,
+      "pending": 0
+    },
+    "replay_after_server_restart_cached": true,
+    "result_rows": 1
+  },
+  "models": {
+    "ctc_baseline_wer": 0.1987179487179487,
+    "ctc_selected_wer": 0.18333333333333332,
+    "ctc_test_clips": 32,
+    "readnet_clips": 48,
+    "readnet_hindi_wer": 0.4161931818181818,
+    "readnet_marathi_wer": 0.8333333333333334
+  }
+}
